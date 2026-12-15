@@ -131,13 +131,14 @@
 
 **Objetivo:** o modelo de dados certo na primeira vez, para todos os clientes.
 
-**Ler:** [`../docs/banco.md`](../docs/banco.md) (inteiro; BD-01…BD-13 e o checklist de PR) · [`../docs/nomenclatura.md`](../docs/nomenclatura.md) "Banco de dados" · [`../docs/anti-padroes.md`](../docs/anti-padroes.md) AP-NAM-05, §C (AP-DB-*) · [`../docs/padrao-ouro.md`](../docs/padrao-ouro.md) GO-04, GO-13 · [`../docs/git-fluxo.md`](../docs/git-fluxo.md) "Migration vai junto com o código" · exceções de banco nas regras do projeto.
+**Ler:** [`../docs/banco.md`](../docs/banco.md) (inteiro; BD-01…BD-14 e o checklist de PR) · [`../docs/nomenclatura.md`](../docs/nomenclatura.md) "Banco de dados" · [`../docs/anti-padroes.md`](../docs/anti-padroes.md) AP-NAM-05, §C (AP-DB-*) · [`../docs/padrao-ouro.md`](../docs/padrao-ouro.md) GO-04, GO-13 · [`../docs/git-fluxo.md`](../docs/git-fluxo.md) "Migration vai junto com o código" · exceções de banco nas regras do projeto.
 
 **Passos:**
 1. **Modelo (só documento, numa etapa):** cada tabela e coluna com tipo e o `BD-xx` que a justifica (dinheiro, datas, ids externos, fornecedor, referências: BD-01…BD-07). Levar ao dono. Por ser documento, o modelo pode ser feito e aprovado **antes** do Gate 2, junto da Fase 4 ou 5 ([`../docs/ui-gosto.md`](../docs/ui-gosto.md) §0.1 item 2); as migrations, só depois do Gate 2.
 2. **Migrations:** no mesmo PR do código, seguindo BD-08…BD-12 (genérica, idempotente, sem classe do app, em todos os repos que usam a coluna, colação, só por migration).
 3. Testar numa **cópia** do banco: rodar, rodar de novo (nada muda), conferir a colação no banco real do ambiente.
 4. Cache cujo formato muda → chave com versão nova (BD-13).
+5. Integração que recebe operação de fora (callback, webhook): UNIQUE no id do fornecedor junto do fornecedor e do dono (BD-14); testar a mesma mensagem duas vezes, inclusive ao mesmo tempo.
 
 **Pronto quando:**
 - Etapa de modelo com cada coluna e o `BD-xx`, aprovada pelo dono.

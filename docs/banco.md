@@ -108,6 +108,18 @@ Quando dois ou mais repositórios (ex.: site e painel) usam o **mesmo banco** e 
 
 ---
 
+## Idempotência
+
+### BD-14 — Repetição se barra pelo id do fornecedor, com UNIQUE no banco
+
+- O que impede processar duas vezes a mesma mensagem de fora (callback, webhook, débito, crédito, estorno) é o **id que o fornecedor dá à operação**, guardado numa coluna `external…` própria (BD-03, BD-04).
+- O banco garante: **UNIQUE** nessa coluna junto do fornecedor e do dono (ex.: `(providerId, userId, externalTransactionId)`). Checar no código antes de gravar não basta: duas chamadas ao mesmo tempo passam juntas pela checagem.
+- Proibido montar a chave com hash ou com nome ou código de outra coisa (produto, jogo, categoria) para ligar registros ou impedir repetição. Se esse nome ou código muda, a mesma operação vira outra chave e é processada de novo.
+- Quando o modelo muda, o dado antigo **migra junto** para a coluna nova, por migration (BD-09). Não fica coluna antiga só para leitura.
+- Motivo (caso real, 2026-11-12): uma carteira usava como chave o hash de jogador + provedora + jogo + id da transação. O mesmo id de transação chegando com outro jogo foi liquidado de novo em quatro fornecedores.
+
+---
+
 ## Checklist de PR — Banco (colar)
 
 - [ ] Dinheiro em inteiro de centavos, coluna `…Cents`, conversão a partir do texto (BD-01)
@@ -121,4 +133,5 @@ Quando dois ou mais repositórios (ex.: site e painel) usam o **mesmo banco** e 
 - [ ] Migrate do deploy com trava (BD-11)
 - [ ] Colação igual em coluna que entra em JOIN, conferida no banco real (BD-12)
 - [ ] Chave de cache com versão nova se o formato mudou (BD-13)
+- [ ] Repetição barrada pelo id do fornecedor em coluna `external…` com UNIQUE (fornecedor + dono); sem hash nem nome na chave (BD-14)
 - [ ] PR avisa que a migration roda sozinha no deploy
