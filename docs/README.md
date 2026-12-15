@@ -17,7 +17,7 @@ A constituição também vale para o dia a dia de qualquer projeto Space, não s
 2. metodo-demandas.md   ← toda solicitação vira demanda (pedido literal, snapshot, dor/causa, etapas, reaproveitamento)
 3. metodo-agentes.md    ← controlador + subagentes, roteador de correção, leis comuns
 4. Conforme o trabalho:
-   - banco, migration, dinheiro, datas, ids externos → banco.md (+ nomenclatura.md, padrao-ouro.md)
+   - banco, migration, dinheiro, datas, ids externos, idempotência → banco.md (+ nomenclatura.md, padrao-ouro.md)
    - git, PR, deploy → git-fluxo.md
    - tela (desenho, admin, listas, skeleton) → ui-gosto.md §0.1, §3.5, §6.7–§6.9, §7.4–§7.5, §11.2
    - código de back → backend.md, entry-point.md, padrao-ouro.md, anti-padroes.md
@@ -86,7 +86,7 @@ Após o sync, o path relativo a partir da pasta da skill é `../docs/<arquivo>.m
 | --- | --- | --- |
 | [entry-point.md](entry-point.md) | Padrão central de fluxo Back | A task **exige** roteiro no `index.ts` da feature. Checklist da task incompleto se não citar o teste de ouro (“abri só o entry, sei o fluxo?”). **Não** auditar um PR no browser — isso não é QA. |
 | [padrao-ouro.md](padrao-ouro.md) | Princípios GO-02…GO-13 | Viram decisão na task: type por operação, JWT, HTTP, jobs, **nomes da empresa** (repo/tabela/coluna — GO-12) e **escolha em runtime por dicionário** (GO-13). Escrever o **porquê** para o júnior. |
-| [banco.md](banco.md) | BD-01…BD-13: dinheiro em centavos `…Cents`, UTC, id externo texto e `external…`, fornecedor como cadastro + `jsonb`, FK para o nosso id, transação, migrations (genérica, idempotente, banco compartilhado, trava), colação, cache versionado | Task que cria ou muda tabela, coluna, migration, dinheiro, data ou integração **cita os BD-* que valem**. Não resumir o arquivo na task. |
+| [banco.md](banco.md) | BD-01…BD-14: dinheiro em centavos `…Cents`, UTC, id externo texto e `external…`, fornecedor como cadastro + `jsonb`, FK para o nosso id, transação, migrations (genérica, idempotente, banco compartilhado, trava), colação, cache versionado, idempotência pelo id do fornecedor com UNIQUE | Task que cria ou muda tabela, coluna, migration, dinheiro, data ou integração **cita os BD-* que valem**. Não resumir o arquivo na task. |
 | [anti-padroes.md](anti-padroes.md) | Catálogo AP-* | O que a task **proíbe**. Critérios podem citar o ID (`AP-HTTP-01`, `AP-NAM-05` no banco). Forma pedagógica: cenário + ouro (ver [tom-professor.md](tom-professor.md)). |
 | [nomenclatura.md](nomenclatura.md) | Manufatura: GitHub, branch, commit, EasyPanel, **PostgreSQL** | **Sempre.** Toda task nomeia alguma coisa. Tabela `snake_case`, coluna camelCase, `createdAt`/`updatedAt`, usuário `space_[cliente]`. Deploy: app = serviço EasyPanel via **`Dockerfile`**; banco = serviço separado (AP-NAM-07). |
 
@@ -285,7 +285,7 @@ Task com **API nova/alterada:** o contrato vai ao **Apidog** no pipeline da skil
 | [metodo-agentes.md](metodo-agentes.md) | Como toda skill executa: subagentes por etapa, modelo pela tarefa, checkpoints, “Pronto quando” + exemplo real, revisor sem contexto, roteador de correções, leis comuns | Sim — todas as skills e todo projeto |
 | [metodo-demandas.md](metodo-demandas.md) | Como toda solicitação vira registro num projeto: demanda, pedido literal, snapshot antes/depois, dor → causa, já existe?, impactos, decisões, etapas, reaproveitamento, tags, status | Sim — todo projeto com `docs/` versionado |
 | [_moldes/](_moldes/) | Moldes do método: `demanda.md`, `snapshot.md`, `etapa.md`, `tarefa-subagente.md` | Copiar para o `docs/_moldes/` do projeto (ou apontar) |
-| [banco.md](banco.md) | BD-01…BD-13: modelagem, dinheiro, datas, ids externos, fornecedores, migrations, cache | Sim |
+| [banco.md](banco.md) | BD-01…BD-14: modelagem, dinheiro, datas, ids externos, fornecedores, migrations, cache, idempotência | Sim |
 | [tom-professor.md](tom-professor.md) | Didática para júnior (PO + Context; QA opcional) | Sim — princípios; moldes de artefato ficam nas skills |
 | [entry-point.md](entry-point.md) | Roteiro no topo do `index.ts`; 16 seções; proibido `prepare`/`handle` | Sim — não resumir |
 | [padrao-ouro.md](padrao-ouro.md) | GO-02 … GO-13 | Sim |
