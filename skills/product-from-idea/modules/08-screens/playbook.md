@@ -72,6 +72,12 @@ Tela da vez (a primeira é a Home, no tema principal)
      (08b-prototipo-navegavel/playbook.md → “Atualizar o protótipo”)
 ```
 
+**Gosto do cliente (toda tela):**
+
+1. **Redesenho começa pela tela aprovada.** Se a tela já existe e o cliente aprovou, os campos, colunas, KPIs e ações dela ficam; muda o visual e o que tiver motivo escrito. Comparar lado a lado antes de mostrar: nada útil dela pode sumir.
+2. **Antes de mostrar ao cliente e no prompt do revisor sem contexto**, conferir o mapa GOSTA / NÃO GOSTA do tipo do produto no `ui-gosto.md` (admin: §11.2), linha a linha, com PASS/FAIL. O revisor recebe o mapa junto com a necessidade e o DS.
+3. **Toda avaliação do cliente vira linha do mapa**: o que gostou e o que não gostou, **com o porquê** (pela `/skill-update`, de forma genérica). O detalhe do produto fica na pasta da demanda.
+
 **Proteção do canvas (toda rodada):**
 
 1. Antes de editar: cópia com data em `{pasta do canvas}/copias/` (ex.: `produto-20260930-130142-antes-minha-conta.pen`).  

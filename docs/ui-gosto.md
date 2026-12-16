@@ -584,7 +584,7 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 
 | ID | Regra |
 |----|--------|
-| GP-SAVE-TOP | **Salvar e Cancelar no topo**, à direita do título da página. Nunca no rodapé |
+| GP-SAVE-TOP | **Salvar e Cancelar no topo**, à direita do título da página, **ou numa barra fixa (flutuante) no rodapé** que acompanha a rolagem. Nunca soltos no meio nem no fim da página (atualizado 2026-12-16) |
 | GP-SWITCH-STATUS | **Switch é só liga/desliga; o status continua visível.** Na lista: switch rápido por linha **e** coluna Status com o estado e os erros (badge ícone + texto: revisar, sem imagem, fora do ar, OK…). Na edição: switch de ativo no cabeçalho do card principal. Aviso não vai ao lado do nome: vai na coluna Status |
 | GP-REORDER-MODE | **Ordenar só em modo de ordem:** botão "Reordenar" → aparecem as alças → "Concluir" ou "Cancelar". Fora desse modo, sem alça. O **Cancelar é obrigatório e desfaz** (foto da ordem ao entrar, restaurada no Cancelar), mesmo que a biblioteca grave cada arrasto. Limitação da biblioteca não é motivo para tirar o Cancelar |
 | GP-ROW-ACTIONS | Ações da linha: switch (quando houver liga/desliga) + menu ⋮ com o resto; no máximo **uma** ação visível além do menu |
@@ -629,7 +629,7 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 | AP-CTA-SPREAD | Par de CTAs com `justify-between` / um em cada borda — **deserto horizontal** entre Primary e outline |
 | AP-META-BASELINE | Valor alto + meta (ID) com `items-end` / baseline inferior — **poço acima** da meta |
 | AP-TWO-FONTS | Display/duas famílias dentro de célula de tabela |
-| AP-SAVE-FOOTER | Salvar/Cancelar no rodapé da página (GP-SAVE-TOP) |
+| AP-SAVE-FOOTER | Salvar/Cancelar no fim da página, que só aparece depois de rolar (GP-SAVE-TOP). A barra fixa no rodapé vale |
 | AP-SWITCH-AS-STATUS | Switch como único sinal de estado; erro/aviso ao lado do nome em vez da coluna Status (GP-SWITCH-STATUS) |
 | AP-HANDLE-ALWAYS | Alça de arrastar sempre visível; modo de ordem sem Cancelar que desfaz (GP-REORDER-MODE) |
 | AP-TWO-TAB-ROWS | Duas fileiras de abas (GP-TABS-ONE-LEVEL) |
@@ -637,7 +637,52 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 | AP-TABLE-OVERFLOW-CARD | Tabela vazando da largura do card em 1280/1536/1920 (GP-TABLE-FIT) |
 | AP-PAGESIZE-UNBOUNDED | Seletor de linhas por página acima de 50 ou sem seletor (GP-TABLE-PAGESIZE) |
 
+#### Mapa GOSTA / NÃO GOSTA do dono (admin) `[AS-IS 2026-12-16]`
+
+> Avaliação do dono sobre um redesenho completo de painel administrativo, tela a tela. **Toda tela de admin, antes de ir ao cliente e no prompt do revisor sem contexto, é conferida contra este mapa: cada linha PASS/FAIL.** Um FAIL aqui é reprovação provável. O porquê de cada linha serve para julgar caso novo.
+
+**GOSTA**
+
+| ID | O quê | Por quê |
+|----|-------|---------|
+| GO-SIDE-SHEET | Clicar na linha abre uma **folha lateral** com o detalhe e as ações | Não perde a lista nem a posição; vê, decide e passa para o próximo sem trocar de tela |
+| GO-HOVER-CARD | **Cartão flutuante** ao passar o mouse no nome da pessoa: dados, totais e atalhos ("Abrir…", "Regras…") | Contexto para decidir sem abrir nada; vira padrão do sistema todo, com o mesmo conteúdo útil em toda tela |
+| GO-STICKY-ACTIONS | Botões de ação **fixos no rodapé** da folha ou do modal | A ação está sempre à mão, mesmo com o conteúdo comprido |
+| GO-TIMELINE | **Linha do tempo** no detalhe: cada evento, quem fez, quando e por quê | Explica o estado atual; sem ela, um item que voltou de estado parece novo e ninguém sabe o que aconteceu |
+| GO-ONE-PLACE-HISTORY | **Histórico geral** de uma entidade numa tela só, e "Histórico" no menu ⋮ de cada item | Ver tudo "numa paulada só"; auditar sem caçar em várias telas |
+| GO-KPI-CARD | Card de KPI **bem desenhado**: número principal grande + submétricas | Lê o estado da tela num olhar; hierarquia clara |
+| GO-QUICK-ACTIONS | Ações rápidas e KPIs no topo das telas de operação | Operação é volume: menos cliques por item |
+| GO-FILTER-PANEL | "Mais filtros" num painel lateral | Filtro avançado sem empurrar a tabela para baixo |
+| GO-EXPORT-COLUMNS | Exportar com escolha das colunas visíveis e uma tela "Minhas exportações" | A pessoa sabe o que vai sair e acompanha o arquivo |
+| GO-EMPTY-ERROR | Estado vazio, skeleton e erro com "Tentar novamente" desenhados | A tela nunca fica em branco nem sem saída |
+| GO-RULES-VISIBLE | Regras que afetam a entidade (limites, permissões) **visíveis** na tela dela | Entende o porquê de um bloqueio sem ir à configuração |
+| GO-HEALTH-METRIC | Métrica que denuncia problema de fornecedor (ex.: conversão de pagamento) | Acha a falha antes da reclamação |
+| GO-SIDEBAR-CLEAR | Barra lateral com grupos claros, item ativo óbvio e **botão de fixar/recolher visível** | Navegação rápida; o dono pediu o botão de fixar |
+
+**NÃO GOSTA**
+
+| ID | O quê | Por quê | Fazer assim |
+|----|-------|---------|-------------|
+| NG-INVENTED-INFO | Tela redesenhada que **inventa campos, colunas ou KPIs** e perde informação da tela que o cliente já aprovou | A tela aprovada tem o que é útil na operação (ex.: de qual fornecedor saiu o pagamento); perder isso piora o produto | Começar pela tela aprovada: os campos, as colunas, os KPIs e as ações ficam; muda o visual e o que tiver motivo escrito |
+| NG-THIN-KPI | KPI como faixa de texto fino, sem card | Sem hierarquia; parece rodapé | GO-KPI-CARD |
+| NG-KPI-UNEVEN | Cards da mesma fileira com número diferente de submétricas | Deixa poço vazio (AP-KPI-VOID) | Mesma quantidade em todos os cards da fileira |
+| NG-HEADER-TALL | Cabeçalho da página em várias linhas (migalha, título, ícone, subtítulo) com espaço vazio ao lado | Come a dobra e não informa nada (AP-CHROME-WASTE) | Uma linha: título à esquerda, ações à direita |
+| NG-TOPBAR-METRIC | Métrica de negócio na barra de cima global | Polui a moldura de todas as telas | Métrica fica no card da tela a que pertence |
+| NG-FLAT | Fundo e superfícies "chapados", linhas da tabela sem separação | Cansa a vista e a leitura da tabela erra de linha | Superfícies em degraus; divisória e hover visível na linha |
+| NG-BAD-LABEL | Rótulo estranho ou coloquial ("na vida", "sacada") | Soa amador e confunde | Rótulo do dicionário de métricas; ícone ou dica quando o termo precisar |
+| NG-SMALL-TEXT | Letra abaixo da escala do DS | Ilegível na operação diária | Mínimo da escala; corpo de tabela no tamanho de corpo |
+| NG-NO-TOOLTIP | Rótulo, ícone ou motivo sem dica | O usuário não aprende o sistema | Dica em tudo que pede explicação, inclusive no motivo que abre um modal |
+| NG-BUREAUCRACY | Etapa de processo que o cliente não pediu (ex.: segunda aprovação) | Atrapalha a operação sem ganho que ele veja | Só o fluxo pedido; controle extra vira pergunta, não tela |
+| NG-LOG-AS-SCREEN | Tela própria para o que é registro (log) | Menu inchado | Registro vai numa tela de Auditoria, com filtro por tipo |
+| NG-SPLIT-COLUMNS | Colunas que parecem duas tabelas na mesma linha | Leitura confusa | Agrupar o que é do mesmo assunto numa célula ou coluna |
+| NG-USELESS-COPY | Dado técnico para copiar na tabela sem uso na operação | Ocupa espaço | Só na folha de detalhe |
+| NG-MISSING-VISUAL | Lista de itens que têm imagem (ex.: jogos) sem a miniatura | Reconhecer pela imagem é mais rápido que pelo nome | Miniatura na tabela |
+| NG-MISSING-TYPE | Tipo do lançamento escondido (ex.: dinheiro real × bônus) | Leva a conclusão errada sobre o número | Selo na linha + filtro |
+| NG-ODD-ROW-ACTION | Botão rápido da linha com forma estranha ou solta | Parece erro e tira a confiança | GP-ROW-ACTIONS com componente do DS |
+
 #### Checklist admin (PASS/FAIL)
+
+- [ ] **Mapa GOSTA / NÃO GOSTA conferido linha a linha** (PASS/FAIL), e a tela nova comparada lado a lado com a aprovada: nada útil dela some  
 
 - [ ] Primary sóbrio (não neon) · um hue de ação  
 - [ ] Wordmark sem segunda marca competindo  
