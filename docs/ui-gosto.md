@@ -639,7 +639,7 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 
 #### Mapa GOSTA / NÃO GOSTA do dono (admin) `[AS-IS 2026-12-16]`
 
-> Avaliação do dono sobre um redesenho completo de painel administrativo, tela a tela. **Toda tela de admin, antes de ir ao cliente e no prompt do revisor sem contexto, é conferida contra este mapa: cada linha PASS/FAIL.** Um FAIL aqui é reprovação provável. O porquê de cada linha serve para julgar caso novo.
+> Avaliação do dono sobre um redesenho completo de painel administrativo, tela a tela (rodadas de 2026-12-16 e 2026-12-17). **Toda tela de admin, antes de ir ao cliente e no prompt do revisor sem contexto, é conferida contra este mapa: cada linha PASS/FAIL.** Um FAIL aqui é reprovação provável. O porquê de cada linha serve para julgar caso novo.
 
 **GOSTA**
 
@@ -657,6 +657,11 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 | GO-EMPTY-ERROR | Estado vazio, skeleton e erro com "Tentar novamente" desenhados | A tela nunca fica em branco nem sem saída |
 | GO-RULES-VISIBLE | Regras que afetam a entidade (limites, permissões) **visíveis** na tela dela | Entende o porquê de um bloqueio sem ir à configuração |
 | GO-HEALTH-METRIC | Métrica que denuncia problema de fornecedor (ex.: conversão de pagamento) | Acha a falha antes da reclamação |
+| GO-TOPBAR-NUMBERS | Os números do negócio que o dono olha toda hora (saldo dos jogadores, lucro do dia) na **barra de cima**, como no sistema atual | Consulta a todo momento sem trocar de tela. Corrigido em 2026-12-16: o dono não gostou do **desenho** da barra, não da informação |
+| GO-DOTTED-HINT | Campo com dica marcado por **sublinhado tracejado** | Sem a marca ninguém descobre que a dica existe |
+| GO-BULK | Selecionar várias linhas e agir em todas de uma vez | Operação é volume; pedido do time |
+| GO-ICON-ROW-ACTIONS | Ações da linha como **ícones** com dica (aprovar, confirmar pagamento…) | Ocupa menos e cabe mais de uma ação por linha |
+| GO-SWITCH-PROVIDER | Trocar o fornecedor de um item (ex.: o gateway de um pagamento) por uma ação fácil + modal de escolha | O item vem atribuído e às vezes precisa sair por outro |
 | GO-SIDEBAR-CLEAR | Barra lateral com grupos claros, item ativo óbvio e **botão de fixar/recolher visível** | Navegação rápida; o dono pediu o botão de fixar |
 
 **NÃO GOSTA**
@@ -667,7 +672,6 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 | NG-THIN-KPI | KPI como faixa de texto fino, sem card | Sem hierarquia; parece rodapé | GO-KPI-CARD |
 | NG-KPI-UNEVEN | Cards da mesma fileira com número diferente de submétricas | Deixa poço vazio (AP-KPI-VOID) | Mesma quantidade em todos os cards da fileira |
 | NG-HEADER-TALL | Cabeçalho da página em várias linhas (migalha, título, ícone, subtítulo) com espaço vazio ao lado | Come a dobra e não informa nada (AP-CHROME-WASTE) | Uma linha: título à esquerda, ações à direita |
-| NG-TOPBAR-METRIC | Métrica de negócio na barra de cima global | Polui a moldura de todas as telas | Métrica fica no card da tela a que pertence |
 | NG-FLAT | Fundo e superfícies "chapados", linhas da tabela sem separação | Cansa a vista e a leitura da tabela erra de linha | Superfícies em degraus; divisória e hover visível na linha |
 | NG-BAD-LABEL | Rótulo estranho ou coloquial ("na vida", "sacada") | Soa amador e confunde | Rótulo do dicionário de métricas; ícone ou dica quando o termo precisar |
 | NG-SMALL-TEXT | Letra abaixo da escala do DS | Ilegível na operação diária | Mínimo da escala; corpo de tabela no tamanho de corpo |
@@ -678,6 +682,14 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 | NG-USELESS-COPY | Dado técnico para copiar na tabela sem uso na operação | Ocupa espaço | Só na folha de detalhe |
 | NG-MISSING-VISUAL | Lista de itens que têm imagem (ex.: jogos) sem a miniatura | Reconhecer pela imagem é mais rápido que pelo nome | Miniatura na tabela |
 | NG-MISSING-TYPE | Tipo do lançamento escondido (ex.: dinheiro real × bônus) | Leva a conclusão errada sobre o número | Selo na linha + filtro |
+| NG-HEAVY-TABS | Filtros rápidos/abas "quadradões", com o ativo pesado | Pesa mais que o conteúdo | Abas ou chips finos |
+| NG-TABS-CHANGE-COLUMNS | Filtro rápido que troca as colunas da tabela | Filtro rápido só filtra; colunas diferentes confundem | Mesmas colunas em todas as visões |
+| NG-UNPAIRED-QUALIFIER | Qualificador sem par ("Total", "agora") quando não há outro valor para comparar | Fica ambíguo | Qualificar só quando houver dois valores |
+| NG-INVISIBLE-SURFACE | Diferença de tom entre superfícies que some numa tela comum (notebook IPS) | Parece tudo uma coisa só | Borda + degrau de cor visível |
+| NG-ACTION-NO-INPUT | Ação que depende de um parâmetro sem campo para ele (ex.: "aplicar rollover" sem dizer qual) | A pessoa não sabe o que vai acontecer | Campo do parâmetro no modal da ação |
+| NG-VAGUE-ACTION | Botão com nome que não diz o que faz ("Abrir o próximo") | Ninguém usa o que não entende | Nome pelo resultado, ou tirar |
+| NG-BIG-SECTION-TITLE | Título da seção grande demais para o conteúdo | Hierarquia desproporcional | Título da seção menor que o da página |
+| NG-NOISE-CAPTION | Aviso que explica o óbvio ("dados ocultos em partes") | Ruído | Tirar |
 | NG-ODD-ROW-ACTION | Botão rápido da linha com forma estranha ou solta | Parece erro e tira a confiança | GP-ROW-ACTIONS com componente do DS |
 
 #### Checklist admin (PASS/FAIL)
