@@ -640,6 +640,8 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 #### Mapa GOSTA / NÃO GOSTA do dono (admin) `[AS-IS 2026-12-16]`
 
 > Avaliação do dono sobre um redesenho completo de painel administrativo, tela a tela (rodadas de 2026-12-16 e 2026-12-17). **Toda tela de admin, antes de ir ao cliente e no prompt do revisor sem contexto, é conferida contra este mapa: cada linha PASS/FAIL.** Um FAIL aqui é reprovação provável. O porquê de cada linha serve para julgar caso novo.
+>
+> **Antes de aplicar qualquer correção do cliente, achar a causa** (por que ele não gostou ou por que sugeriu): tamanho, falta de padrão, hierarquia, contraste, nome… e **corrigir a causa em todas as telas e componentes onde ela aparece**, não só no ponto apontado. Exemplo: um título reprovado por estar fora do padrão vira a conferência do padrão de títulos no sistema inteiro. Assim o cliente não revisa de novo o mesmo problema em outra tela.
 
 **GOSTA**
 
