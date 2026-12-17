@@ -664,6 +664,10 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 | GO-BULK | Selecionar várias linhas e agir em todas de uma vez | Operação é volume; pedido do time |
 | GO-ICON-ROW-ACTIONS | Ações da linha como **ícones** com dica (aprovar, confirmar pagamento…) | Ocupa menos e cabe mais de uma ação por linha |
 | GO-SWITCH-PROVIDER | Trocar o fornecedor de um item (ex.: o gateway de um pagamento) por uma ação fácil + modal de escolha | O item vem atribuído e às vezes precisa sair por outro |
+| GO-STATE-FIRST-ACTION | O botão principal da folha muda com o estado (Aprovar quando é para aprovar) | Decide em um clique |
+| GO-TIMELINE-COLLAPSE | Linha do tempo com 3–4 eventos e "Ver tudo" | Mostra o essencial sem ocupar |
+| GO-CARD-GRID-ITEMS | Itens visuais (jogos) em cards lado a lado, como o usuário final vê | Reconhece na hora |
+| GO-HINT-TYPES | Um tipo de dica por dado (usuário, saldo, alerta, status), igual em todas as telas | Mesmo dado, mesma dica |
 | GO-SIDEBAR-CLEAR | Barra lateral com grupos claros, item ativo óbvio e **botão de fixar/recolher visível** | Navegação rápida; o dono pediu o botão de fixar |
 
 **NÃO GOSTA**
@@ -692,6 +696,17 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 | NG-VAGUE-ACTION | Botão com nome que não diz o que faz ("Abrir o próximo") | Ninguém usa o que não entende | Nome pelo resultado, ou tirar |
 | NG-BIG-SECTION-TITLE | Título da seção grande demais para o conteúdo | Hierarquia desproporcional | Título da seção menor que o da página |
 | NG-NOISE-CAPTION | Aviso que explica o óbvio ("dados ocultos em partes") | Ruído | Tirar |
+| NG-NO-STANDARD | A mesma coisa desenhada de jeitos diferentes em telas diferentes (folha lateral, bloco do usuário, tabela, estado vazio) | "O que deixa as pessoas sem entender são padrões" | Um componente por coisa, usado em todo lugar |
+| NG-SHEET-HOLE | Blocos lado a lado com alturas diferentes deixando buraco | "Aquele buraco não existe" | Empilhar ou igualar alturas |
+| NG-MIXED-ALIGN | Na mesma lista, parte alinhada à esquerda e parte à direita | Quebra a leitura | Rótulo à esquerda, valor à direita, mesma regra em toda a lista |
+| NG-ACTIONS-MESS | Botões do rodapé com espaçamentos diferentes e ⋮ entre eles | Parece quebrado | Principal pelo estado, secundárias agrupadas, ⋮ no fim, espaçamento do DS |
+| NG-HINT-ON-HEADER | Marca de dica no cabeçalho da coluna para dizer que a linha tem dica | A dica é do valor | Tracejado só no valor que tem dica |
+| NG-OVERLAP | Barra que aparece por cima de outra (seleção sobre filtros) | Esconde controle | Substitui na mesma faixa ou faixa própria |
+| NG-BURIED-INFO | Alerta de risco, regras ativas ou movimentos lá embaixo da página | Ninguém rola para descobrir | O que decide fica no topo |
+| NG-CARD-FOR-ONE-FIELD | Card grande para um dado só (cadastro, último acesso) ou dado repetido em dois cards | Ocupa e repete | Dado curto no cabeçalho |
+| NG-INTERNAL-CONCEPT | Mostrar ao operador um conceito interno que ele não usa (ex.: fornecedor técnico por trás) | Irrelevante para ele | Mostrar o conceito que ele conhece |
+| NG-COLOR-NO-MEANING | Cor que não diz nada (roxo no saldo que subiu ou desceu) | Não se lê | Cor e seta pelo significado (subiu/desceu) |
+| NG-INVENTED-SURFACE | Cor de tabela, card ou modal inventada fora dos degraus do DS | Fica cada parte de uma cor | Só os degraus do DS |
 | NG-ODD-ROW-ACTION | Botão rápido da linha com forma estranha ou solta | Parece erro e tira a confiança | GP-ROW-ACTIONS com componente do DS |
 
 #### Checklist admin (PASS/FAIL)
