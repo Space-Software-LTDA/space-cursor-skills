@@ -697,7 +697,7 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 | NG-BIG-SECTION-TITLE | Título da seção grande demais para o conteúdo | Hierarquia desproporcional | Título da seção menor que o da página |
 | NG-NOISE-CAPTION | Aviso que explica o óbvio ("dados ocultos em partes") | Ruído | Tirar |
 | NG-NO-STANDARD | A mesma coisa desenhada de jeitos diferentes em telas diferentes (folha lateral, bloco do usuário, tabela, estado vazio) | "O que deixa as pessoas sem entender são padrões" | Um componente por coisa, usado em todo lugar |
-| NG-SHEET-HOLE | Blocos lado a lado com alturas diferentes deixando buraco | "Aquele buraco não existe" | Empilhar ou igualar alturas |
+| NG-SHEET-HOLE | Blocos lado a lado com alturas diferentes deixando buraco | "Aquele buraco não existe" | Lado a lado com a **mesma altura** (o dono prefere lado a lado: quem e quanto vistos juntos, 2026-12-17); empilhar só se não couber |
 | NG-MIXED-ALIGN | Na mesma lista, parte alinhada à esquerda e parte à direita | Quebra a leitura | Rótulo à esquerda, valor à direita, mesma regra em toda a lista |
 | NG-ACTIONS-MESS | Botões do rodapé com espaçamentos diferentes e ⋮ entre eles | Parece quebrado | Principal pelo estado, secundárias agrupadas, ⋮ no fim, espaçamento do DS |
 | NG-HINT-ON-HEADER | Marca de dica no cabeçalho da coluna para dizer que a linha tem dica | A dica é do valor | Tracejado só no valor que tem dica |
