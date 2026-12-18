@@ -88,7 +88,11 @@ Tela da vez (a primeira é a Home, no tema principal)
 4. **Revisor sem contexto** (regras): recebe o DS, o problema e a solução; diz se funciona.
 5. **Revisor visual** (obrigatório): recebe a proposta, o público e o **print** de cada tela e avalia o que se vê (alinhamento, buracos, sobreposição, hierarquia, cor). Ler os nós não substitui olhar a tela.
 6. **QA de padrão:** lê tudo o que os desenhistas fizeram e lista onde a mesma coisa está diferente. Não é a lei: desvio com justificativa válida fica; o Controlador sintetiza.
-7. **Rótulo só do dicionário de métricas.** Se o dicionário tem um rótulo que o cliente reprovou, corrigir o dicionário primeiro (é a causa).
+7. **Nota de 0 a 10 em toda revisão.** Todo revisor (plano, componentes, regras, visual) entrega pontos positivos, pontos negativos, melhoras sugeridas, **nota de 0 a 10** e o que levaria a nota a 10. Nota abaixo de 8 → corrigir e revisar de novo. O 10 nem sempre vem; a nota mostra se a entrega está boa e onde melhorar.
+8. **Componente novo passa por um revisor da ideia** antes de virar padrão: ele diz se a ideia resolve o problema, aponta os pontos positivos e negativos, sugere melhoras e dá nota de 0 a 10.
+9. **As 4 perguntas em cada decisão** (desenhista e revisor): estou indo para o lado certo? o cliente gostaria disto (conferir no mapa de gosto)? ajuda o usuário? é a informação mais útil para este lugar? A resposta curta vai no plano.
+10. **Todo agente recebe sempre** o DS (fundamentos e componentes, pelos ids do arquivo em que trabalha), as regras e as leis do projeto e o mapa de gosto. Faltar um deles é a causa mais comum de tela fora do padrão.
+11. **Rótulo só do dicionário de métricas.** Se o dicionário tem um rótulo que o cliente reprovou, corrigir o dicionário primeiro (é a causa).
 
 **Proteção do canvas (toda rodada):**
 
