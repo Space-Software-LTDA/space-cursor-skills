@@ -138,6 +138,7 @@ A re-conferência cega do `design-system-apply` (conferir de novo sem olhar a li
 | Regra que só vale num projeto, ou exceção do projeto à constituição | Regras do projeto (ex.: `.claude/CLAUDE.md`), na seção do assunto, como regra afirmativa | Edição direta pelo Controlador, com o motivo e a data |
 | Fato de como o sistema funciona hoje | `docs/sistema/` do projeto | No fechamento da demanda |
 | Decisão de uma demanda | Tabela de decisões da demanda | Na hora |
+| Gosto ou decisão do dono que vale além da tarefa (passa no teste do §7.2) | Registro `G-` (gosto) ou `D-` (decisão), um arquivo por regra | Fluxo do §7.5: proposta numa linha, ok do dono, grava e indexa |
 
 Na dúvida, geral, com a parte particular como exemplo. Correção geral presa nas regras de um projeto não chega aos outros (caso real, outubro de 2026: regras de banco e de tela de um projeto ficaram semanas só nele).  
 5. Skill ainda em rascunho local (não promovida): o registro vai para o arquivo de lições do rascunho; ao promover, as lições viram regra.
@@ -194,4 +195,90 @@ A proibição é para a **âncora da skill**. As **regras do projeto**, escritas
 | Plano aprovado mora no repositório | Dentro da demanda (`docs/demandas/…`), nunca só na pasta de planos da ferramenta |
 | Bases de usuários nunca apagadas | Em qualquer limpeza (PC, servidor, pasta): arquivo com dado de usuário (dump, banco, planilha, CSV, JSON de base, ZIP de base, texto com e-mail ou telefone) é salvo e agrupado num lugar só, com a origem anotada, mesmo dentro de pasta marcada para apagar. Não copiar o conteúdo para o chat nem para docs: só nome, tamanho e tipo de dado |
 | Marca do humano é dele | Em lista que o humano marcou, só preencher item em branco; conferir as marcas antes e depois de editar |
+| Memória só com o ok do dono | Registro na memória dos agentes segue o §7: teste de utilidade, modelo de contexto, ok do dono; silêncio não é aprovação |
 | Credencial fora do texto | Credencial nunca vai para o git, para `docs/` nem para o chat: só o nome do serviço e onde está guardada ([padrao-ouro.md](padrao-ouro.md) GO-09) |
+
+---
+
+## 7. Memória dos agentes: o que entra e como (LEI, desde 2026-12-20)
+
+**Por quê:** a memória (banco com busca por significado) só ajuda se devolver a regra que vale. Fala solta, sem contexto, enche o banco de ruído; histórico e fala velha devolvidos como regra fazem o agente errar com confiança. Regra do dono: "nem toda coisa que eu falo é informação útil para salvar"; "uma frase, uma informação minha sem contexto vira inútil".
+
+Métodos que embasam: registro de decisão (ADR/MADR), registrar durante o trabalho (KCS), comparar com o que já existe antes de gravar (Mem0), frase de contexto antes do vetor (Contextual Retrieval) e uma ideia por registro (nota atômica).
+
+### 7.1 A fonte é o arquivo no git
+O banco é um índice que se reconstrói do zero. Nenhum registro curado existe só no banco. Onde mora:
+- **`G-` (gosto do dono, vale para qualquer produto):** `docs/gosto/G-###-slug.md` desta constituição. O [ui-gosto.md](ui-gosto.md) guarda os princípios e aponta para eles.
+- **`D-` (decisão de um projeto):** `docs/decisoes/D-###-slug.md` do repositório do projeto.
+- Molde: [`_moldes/registro.md`](_moldes/registro.md).
+
+### 7.2 Teste de utilidade
+Uma fala do dono só vira registro se passar nas quatro perguntas:
+1. Vale além desta tarefa?
+2. Muda o que um agente faz no futuro (regra, gosto, decisão, fato do sistema, lição de erro)?
+3. Tem um porquê, dito ou que dá para tirar do contexto?
+4. É nova ou muda algo que já existe? Se já existe, não duplica: atualiza, substitui ou só liga a fala como evidência.
+
+**Nunca vira registro:** aprovação curta ("pode", "ok", "sobe"), pergunta, status do momento, comando operacional, desabafo sem regra, dado pessoal, segredo.
+
+### 7.3 Gatilhos
+
+| # | Gatilho | Como o agente percebe | Gera |
+|---|---|---|---|
+| 1 | Correção do dono | "já falei", "de novo", "sempre", "nunca", "não é assim"; é o roteador do §4 | `G-` ou regra |
+| 2 | Decisão numa escolha | O dono responde uma pergunta de abordagem e a resposta vale para o futuro | `D-` |
+| 3 | Ordem explícita | "anota isso", "isso é regra", "guarda isso" | O tipo indicado |
+| 4 | Entrega aprovada | "aprovei", "ficou ótimo" numa tela ou fluxo | Exemplo positivo num `G-` |
+| 5 | Demanda concluída | A ficha muda para concluída | Candidatos `D-` da tabela de decisões |
+| 6 | **Limpar a sessão** | O dono manda limpar ("limpa a sessão", `/limpar-sessao`) | Antes de limpar: revisa a conversa, mostra a fila de candidatos, grava só o aprovado, sobe a conversa como bruto e só então limpa |
+| 7 | **PR juntado, em qualquer base** (`HML` ou `main`) | O merge do PR | Reindexa os docs que mudaram e a descrição do PR. Não cria registro |
+
+Nada sobe a cada mensagem: a coleta acontece só nos gatilhos 6 e 7, ou por ordem do dono.
+
+### 7.4 Modelo de contexto (todo registro curado tem)
+
+| Campo | Pergunta |
+|---|---|
+| `id`, `tipo`, `titulo` | `G-###` gosto · `D-###` decisão; título numa frase |
+| `regra` | O quê? 1 a 3 frases, no imperativo |
+| `porque` | Por quê? O que acontece se não seguir |
+| `escopo` | Onde? global · projeto · repo · tela · componente |
+| `para_quem` | Quem obedece? (quem desenha tela, revisor, deploy, banco…) |
+| `quando` | Em que situação vale; `vigente_desde` |
+| `como_aplicar` | Faz / não faz, com exemplos |
+| `evidencia` | Fala literal do dono + data; PR, tela ou nó citados |
+| `gatilho` | Qual dos 7 gerou |
+| `status` | proposto · vigente · superado; `substitui` / `substituido_por` |
+| `aprovado_por`, `aprovado_em` | Sempre o dono, com a palavra dele |
+
+Ao indexar, a frase de contexto (tipo, escopo, título) vai na frente do texto. Um registro = um trecho, sem cortar.
+
+### 7.5 Fluxo
+1. Gatilho.
+2. O agente busca na memória e nos registros algo parecido e decide: **igual** (só liga a fala como evidência) · **complementa** (propõe atualizar) · **contradiz** (propõe substituir; o antigo vira superado) · **novo** (escreve o registro inteiro).
+3. Propõe numa linha: "Registro G-041 'Card de KPI tem 3 submétricas' (substitui G-012)? ok".
+4. **ok** → grava o `.md`, commit na branch de docs, indexa como vigente. **não** → descarta. **edita: …** → ajusta e grava.
+5. Sem resposta → fica `proposto` e volta na próxima revisão (gatilho 6). **Silêncio não é aprovação:** item que o dono não comentou nunca vira vigente, nem "aprovado pelo dono" numa ficha.
+
+O dono só diz ok, não ou edita; o agente escreve o registro com o contexto que tem em mãos. Em lote (seed, demanda concluída): até 20 por vez, numerados.
+
+### 7.6 Camadas de autoridade
+A busca devolve por camada, a de mais autoridade primeiro. A camada de cima sempre vence; a data só desempata dentro da camada.
+
+| Camada | O que é | Exemplos |
+|---|---|---|
+| L3 Norma | O que deve ser feito | regras do projeto (`CLAUDE.md`), esta constituição, skills, agentes, `G-`, `D-` |
+| L2 Estado | Como o sistema é hoje | `docs/sistema/`, dicionário de métricas, DS do produto, casos de teste |
+| L1 Histórico | O que aconteceu | demandas, PRs, planos, docs de branch que não é a principal |
+| L0 Bruto | Evidência crua | falas do dono; respostas de agente só quando pedidas |
+| Arquivo | Fora da busca padrão | referências, moldes, cópias |
+
+Conteúdo sensível (dado pessoal, token, senha) que chegar ao banco junto de uma conversa é guardado como veio e sai **mascarado** em toda resposta; sem máscara, só para quem o dono marcou como ADM.
+
+### 7.7 Proibido
+- Gravar `vigente` sem o ok do dono.
+- Registro só no banco.
+- Resumir com IA e jogar fora a fala original.
+- Um registro com várias regras.
+- Subir conversa a cada mensagem, por hook ou agendamento, sem o dono ter definido.
+

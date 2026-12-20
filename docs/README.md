@@ -15,7 +15,7 @@ A constituição também vale para o dia a dia de qualquer projeto Space, não s
 ```text
 1. Este README
 2. metodo-demandas.md   ← toda solicitação vira demanda (pedido literal, snapshot, dor/causa, etapas, reaproveitamento)
-3. metodo-agentes.md    ← controlador + subagentes, roteador de correção, leis comuns
+3. metodo-agentes.md    ← controlador + subagentes, roteador de correção, leis comuns, memória dos agentes (§7)
 4. Conforme o trabalho:
    - banco, migration, dinheiro, datas, ids externos, idempotência → banco.md (+ nomenclatura.md, padrao-ouro.md)
    - git, PR, deploy → git-fluxo.md
@@ -26,7 +26,7 @@ A constituição também vale para o dia a dia de qualquer projeto Space, não s
 
 Feature nova de ponta a ponta (do pedido ao PR) num projeto que já existe: a skill `create-feature` conduz a ordem acima em fases com gates — leitura dela no mapa abaixo.
 
-Moldes do método: [`_moldes/`](_moldes/) (`demanda.md`, `snapshot.md`, `etapa.md`, `tarefa-subagente.md`).
+Moldes do método: [`_moldes/`](_moldes/) (`demanda.md`, `snapshot.md`, `etapa.md`, `tarefa-subagente.md`, `registro.md`). Registros de gosto do dono: [`gosto/`](gosto/) (`G-###`).
 
 ---
 
@@ -137,6 +137,7 @@ Task com **API nova/alterada:** o contrato vai ao **Apidog** no pipeline da skil
 | [tom-professor.md](tom-professor.md) | Só no texto “Como deveria ser” | Explicar o esperado citando § DS / `AP-FE-*`. **Não** copiar decomposição de task do PO. |
 | **DS do produto** (`.docs/DESIGN_SYSTEM.md` ou anexo da task) | Task / produto tem `P-…` forjados (Forge/Apply) | Auditar o feito contra esses `P-…` **além** do Space DS. Prioridade: repo/tema BO → `P-…` do produto → Space DS no buraco → mock só campos/ações. **Não** rodar o loop Apply (mini-A / Fix no canvas ou construtor) — isso é `design-system-apply`. |
 | [ui-gosto.md](ui-gosto.md) parte geral (§1–§10) | Toda tela | Checklist geral §10 como apoio visual (o Space DS continua a régua principal do QA). |
+| [gosto/](gosto/README.md) (`G-` vigentes) | Toda tela | Carga fixa, inteira: regra de gosto do dono com o porquê; achado cita o id. |
 | [ui-gosto.md](ui-gosto.md) §11.1.5 | Produto cassino: home/player com prova social, jackpot, ticker, “maiores ganhos” | Régua **global ≠ contextual**. FAIL se ticker **e** painel globais; PASS se nested no card (`P-JACKPOT-WINNERS` ou equivalente) + no máx. 1 global (`P-WINS` / `P-TICKER`). |
 | [ui-gosto.md](ui-gosto.md) §11.2 | Admin / dashboard / B2B (ex.: gateway admin) | Checklist `GP-…` / `AP-…`: tabela canônica, badge único, anti chrome-waste / KPI void / metric crush / **grid-hole / CTA-spread / meta-baseline** (caça **intra-card**); Scan default **~1300×800**. Hex = DS do produto. |
 
