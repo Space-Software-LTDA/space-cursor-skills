@@ -25,7 +25,10 @@ Leia o §7 inteiro antes de começar: teste de utilidade (§7.2), modelo de cont
 
 ## Fluxo do agente
 
-0. **No gatilho 7 (PR juntado):** abrir com um resumo do contexto em até 5 linhas: o que o PR resolve, por quê, decisões tomadas no caminho e o que ficou pendente. O resto do fluxo é igual.
+0. **No gatilho 7 (PR juntado):**
+   - lê só a conversa **desde o PR anterior juntado nesta sessão até este** (sem PR anterior: desde o começo da sessão);
+   - abre com um resumo do contexto em até 5 linhas (o que o PR resolve, por quê, decisões do caminho, o que ficou pendente);
+   - **não mostra a fila para aprovação:** grava direto (passo 5) e avisa numa linha o que gravou (metodo-agentes §7.5, exceção do gatilho 7).
 1. **Revisar a conversa inteira**, inclusive o resumo de compactação, se houver. Procurar falas do dono que passam nas 4 perguntas do §7.2: correção, decisão numa escolha, "anota isso", entrega aprovada com o porquê. Pular aprovação curta, pergunta, status, comando, dado pessoal e segredo.
 2. **Comparar com o que já existe** antes de propor: os `G-` (`docs/gosto/` da constituição), os `D-` (`docs/decisoes/` do projeto), as regras do projeto e a busca da memória (`buscar`, camadas L3 e L2). Para cada candidato, decidir: igual (só liga a fala como evidência) · complementa · substitui · novo.
 3. **Juntar os pendentes:** registros com `status: proposto` de sessões anteriores voltam para a fila.
@@ -36,7 +39,7 @@ Leia o §7 inteiro antes de começar: teste de utilidade (§7.2), modelo de cont
    3. igual a G-012 · só liga a fala como evidência
    ```
    Pedir a resposta no formato "1 ok, 2 não, 3 edita: …". Fila vazia: dizer isso em uma linha e ir para o passo 6.
-5. **Gravar só o que o dono aprovou**, no molde [`../../docs/_moldes/registro.md`](../../docs/_moldes/registro.md): `status: vigente`, `aprovado_por` e `aprovado_em` com a palavra dele. Item que o dono não comentou fica `proposto` (silêncio não é aprovação). "não" descarta. Commit numa branch de docs e PR, pelas regras de git do projeto.
+5. **Gravar** (gatilho 6: só o que o dono aprovou; gatilho 7: tudo o que passou no teste e na comparação, com `aprovado_por: regra do gatilho 7`), no molde [`../../docs/_moldes/registro.md`](../../docs/_moldes/registro.md): `status: vigente`, `aprovado_por` e `aprovado_em` com a palavra dele. Item que o dono não comentou fica `proposto` (silêncio não é aprovação). "não" descarta. Commit numa branch de docs e PR, pelas regras de git do projeto.
 6. **Subir a conversa como bruto (L0)**, só no Claude Code e só se o coletor estiver instalado nesta máquina:
    ```bash
    bun <clone do space_memoria_backend>/collector/index.ts --sessao <id da sessão>
@@ -47,7 +50,7 @@ Leia o §7 inteiro antes de começar: teste de utilidade (§7.2), modelo de cont
 
 ## Leis
 
-- Nunca gravar `vigente` sem o ok do dono para aquele item.
+- Nunca gravar `vigente` sem o ok do dono para aquele item, fora do gatilho 7.
 - Nunca limpar antes de mostrar a fila, e nunca limpar com a gravação ou o PR falhando sem avisar.
 - A conversa sobe só aqui (ou por ordem do dono): nada de hook ou agendamento.
 - Credencial, token e dado pessoal nunca vão para um registro nem para o chat.

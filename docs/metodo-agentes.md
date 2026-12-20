@@ -231,7 +231,7 @@ Uma fala do dono só vira registro se passar nas quatro perguntas:
 | 4 | Entrega aprovada | "aprovei", "ficou ótimo" numa tela ou fluxo | Exemplo positivo num `G-` |
 | 5 | Demanda concluída | A ficha muda para concluída | Candidatos `D-` da tabela de decisões |
 | 6 | **Limpar a sessão** | O dono manda limpar ("limpa a sessão", `/limpar-sessao`) | Antes de limpar: revisa a conversa, mostra a fila de candidatos, grava só o aprovado, sobe a conversa como bruto e só então limpa |
-| 7 | **PR juntado, em qualquer base** (`HML` ou `main`) | O agente junta o PR na sessão, ou fica sabendo que ele foi juntado (conferência de status no começo da sessão) | O mesmo da limpeza: resumo do contexto do trabalho do PR + a mesma fila numerada de candidatos, para o ok do dono; grava só o aprovado e sobe a conversa como bruto. Reindexa os docs que mudaram e a descrição do PR. Assim nada depende só de o dono mandar limpar |
+| 7 | **PR juntado, em qualquer base** (`HML` ou `main`) | O agente junta o PR na sessão, ou fica sabendo que ele foi juntado (conferência de status no começo da sessão) | Lê só a conversa **desde o PR anterior até este**; monta o resumo do contexto e a fila; **grava e sobe sem perguntar** (exceção do §7.5) e avisa numa linha o que gravou. Sobe a conversa como bruto e reindexa os docs e a descrição do PR. Assim nada depende só de o dono mandar limpar |
 
 Nada sobe a cada mensagem: a coleta acontece só nos gatilhos 6 e 7, ou por ordem do dono. Os dois rodam o mesmo fluxo, da skill `limpar-sessao` (no gatilho 7, sem limpar no fim).
 
@@ -258,6 +258,7 @@ Ao indexar, a frase de contexto (tipo, escopo, título) vai na frente do texto. 
 2. O agente busca na memória e nos registros algo parecido e decide: **igual** (só liga a fala como evidência) · **complementa** (propõe atualizar) · **contradiz** (propõe substituir; o antigo vira superado) · **novo** (escreve o registro inteiro).
 3. Propõe numa linha: "Registro G-041 'Card de KPI tem 3 submétricas' (substitui G-012)? ok".
 4. **ok** → grava o `.md`, commit na branch de docs, indexa como vigente. **não** → descarta. **edita: …** → ajusta e grava.
+   - **Exceção, gatilho 7 (PR juntado):** o agente não pergunta. Grava como vigente o que passou no teste do §7.2 e na comparação do passo 2, com `aprovado_por: regra do gatilho 7`, e avisa numa linha ("Gravei D-012, D-013"). O dono corrige depois, se quiser ("tira o D-013" vira `superado`). Dono, 2026-12-20: "Do último PR até esse PR, o histórico de conversa, extrair as coisas e fazer a fila para subir [...] nem me pergunta, ele só faz e sobe".
 5. Sem resposta → fica `proposto` e volta na próxima revisão (gatilho 6 ou 7). **Silêncio não é aprovação:** item que o dono não comentou nunca vira vigente, nem "aprovado pelo dono" numa ficha.
 
 O dono só diz ok, não ou edita; o agente escreve o registro com o contexto que tem em mãos. Em lote (seed, demanda concluída): até 20 por vez, numerados.
@@ -276,7 +277,7 @@ A busca devolve por camada, a de mais autoridade primeiro. A camada de cima semp
 Conteúdo sensível (dado pessoal, token, senha) que chegar ao banco junto de uma conversa é guardado como veio e sai **mascarado** em toda resposta; sem máscara, só para quem o dono marcou como ADM.
 
 ### 7.7 Proibido
-- Gravar `vigente` sem o ok do dono.
+- Gravar `vigente` sem o ok do dono, fora do gatilho 7.
 - Registro só no banco.
 - Resumir com IA e jogar fora a fala original.
 - Um registro com várias regras.
