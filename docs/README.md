@@ -43,6 +43,7 @@ PO, QA e contexto de produto **não** são o mesmo leitor. O mesmo arquivo serve
 | `project-context-doc` | Documentar o produto que **já existe** no código | A constituição vira **guardrail G-xxx** quando o código de fluxo/contrato importa. Não gera PBI. |
 | `product-from-idea` | Definir um produto novo da ideia à tarefa (12 fases) | A constituição entra só nas fases do time (Setup, DS, Telas, Tarefas), pelas skills que ela chama. Nas fases de produto (1–5) não se lê constituição. |
 | `create-feature` | Levar uma feature nova num produto que **já existe** do pedido ao PR para `HML` (12 fases com gates) | A constituição é a **regra de cada fase**: a skill guarda só a ordem, os gates e o "Pronto quando" e aponta arquivo + seção/ID. Quem executa a fase lê o trecho apontado, não um resumo. |
+| `redesign` | Redesenhar telas de um produto que **já existe** (nível P · M · G), tela por tela, até o OK do dono e a entrega a tarefas ou código | A constituição é a regra de cada fase e o gosto vem dos `G-`/`D-` **por id**; primeira skill que consulta a memória (§7) antes de perguntar ou decidir. Back-end novo vai para a `create-feature`. |
 | `skill-update` | Manter o pack | Garante que o mapa deste README continue verdadeiro. Não usa a constituição para task nem para QA. |
 
 **Proibido:** a skill de QA “completar” uma task de back com entry point. A skill de PO “aprovar visual” no lugar do QA. A skill de contexto inventar stack nova em vez de descrever o que o repo faz. Forge inventariar mock como lei. Apply inventar `P-…` ausente (voltar ao Forge).
@@ -232,6 +233,31 @@ Task com **API nova/alterada:** o contrato vai ao **Apidog** no pipeline da skil
 | [tom-professor.md](tom-professor.md) e o resto do mapa do PO | Fase 11 | Pela skill `po-techlead-scrum` |
 
 **Esta skill não lê para:** auditar código, escrever task fora da Fase 11, nem criar o DS sem o Forge.
+
+---
+
+### `redesign` — redesenho de telas que já existem
+
+**Objetivo com estas docs:** redesenhar sem retrabalho nem regressão do que o dono aprovou. A skill tem a ordem, os gates (nível · componentes aprovados · perguntas do pacote · OK por tela · "pode codar") e o "Pronto quando"; o gosto entra pelos registros `G-`/`D-`, citados pelo id.
+
+**Sempre ler:**
+
+| Arquivo | Por quê | Como usar |
+| --- | --- | --- |
+| [metodo-agentes.md](metodo-agentes.md) §1, §3, §7 | Controlador e cartão, revisor sem contexto, memória dos agentes (consulta, gatilhos 6 e 7, silêncio) | Arquitetura da skill; fases 4, 7, 8 e 9 |
+| [metodo-demandas.md](metodo-demandas.md) + [_moldes/](_moldes/) | O redesenho é uma demanda; cada tela é uma etapa | Fases 1 e 9 |
+| [gosto/](gosto/README.md) | O gosto do dono, um registro por regra | Fase 2 (proposto pendente), 4 (por id) e 7 (o revisor lê todos os vigentes) |
+| As regras do projeto | Canvas, frame do DS, catálogo de componentes, exceções | Antes da fase 0 |
+
+**Se o trabalho tocar:**
+
+| Arquivo | Quando | Como usar |
+| --- | --- | --- |
+| [ui-gosto.md](ui-gosto.md) §0.1 | Fase 10 | Gate "pode codar" |
+| [ui-gosto.md](ui-gosto.md) e [design-system.md](design-system.md) | Fases 4, 5 e 7 | Pelos `G-` e pelo DS do produto; seção citada, nunca copiada |
+| [git-fluxo.md](git-fluxo.md) | Fase 9 | PR de docs; gatilho 7 depois do merge |
+
+**Esta skill não lê para:** back-end novo (`create-feature`), criar o DS (`design-system-forge`), aplicar DS em código já feito (`design-system-apply`).
 
 ---
 
