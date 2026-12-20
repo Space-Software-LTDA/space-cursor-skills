@@ -1,0 +1,33 @@
+---
+id: G-001
+tipo: gosto
+titulo: O que vale numa tela vale em todas
+escopo: global
+para_quem: [quem desenha tela, quem faz front, revisores de UI e QA]
+status: vigente
+vigente_desde: 2026-12-20
+substitui:
+substituido_por:
+gatilho: seed (lote 1, base do revisor do dono)
+aprovado_por: dono ("Todos ok")
+aprovado_em: 2026-12-20
+tags: [gosto, ui]
+---
+
+# G-001 · O que vale numa tela vale em todas
+
+## Regra
+Corrigir um defeito ou aplicar um ajuste em todas as telas irmãs, todos os produtos e todos os componentes iguais, não só no exemplo apontado.
+
+## Por quê
+Corrigir só o exemplo obriga o dono a achar o mesmo defeito tela por tela.
+
+## Quando vale
+Toda correção visual ou de comportamento.
+
+## Como aplicar
+- Faz: procurar o mesmo padrão no sistema inteiro antes de entregar.
+- Não faz: entregar só a tela citada.
+
+## Evidência
+- "Ajusta isso em todos os provedores" (2026-11-12)
