@@ -5,3 +5,4 @@
 
 | Data | O que estava errado | Causa | Regra nova / ajuste | Onde na skill |
 |------|--------------------|-------|---------------------|---------------|
+| 2026-12-20 | O gatilho 7 (PR juntado) só reindexava docs e a descrição do PR | O agente entendeu "PRs mergeados" como reindexação; o dono queria a mesma fila da limpeza | O gatilho 7 roda o mesmo fluxo: resumo do contexto + fila de candidatos para o ok do dono, sem limpar no fim. Assim nada depende só do dono mandar limpar | SKILL.md (Papel, Trigger, passos 0 e 7); metodo-agentes.md §7.3 |

@@ -231,9 +231,9 @@ Uma fala do dono só vira registro se passar nas quatro perguntas:
 | 4 | Entrega aprovada | "aprovei", "ficou ótimo" numa tela ou fluxo | Exemplo positivo num `G-` |
 | 5 | Demanda concluída | A ficha muda para concluída | Candidatos `D-` da tabela de decisões |
 | 6 | **Limpar a sessão** | O dono manda limpar ("limpa a sessão", `/limpar-sessao`) | Antes de limpar: revisa a conversa, mostra a fila de candidatos, grava só o aprovado, sobe a conversa como bruto e só então limpa |
-| 7 | **PR juntado, em qualquer base** (`HML` ou `main`) | O merge do PR | Reindexa os docs que mudaram e a descrição do PR. Não cria registro |
+| 7 | **PR juntado, em qualquer base** (`HML` ou `main`) | O agente junta o PR na sessão, ou fica sabendo que ele foi juntado (conferência de status no começo da sessão) | O mesmo da limpeza: resumo do contexto do trabalho do PR + a mesma fila numerada de candidatos, para o ok do dono; grava só o aprovado e sobe a conversa como bruto. Reindexa os docs que mudaram e a descrição do PR. Assim nada depende só de o dono mandar limpar |
 
-Nada sobe a cada mensagem: a coleta acontece só nos gatilhos 6 e 7, ou por ordem do dono.
+Nada sobe a cada mensagem: a coleta acontece só nos gatilhos 6 e 7, ou por ordem do dono. Os dois rodam o mesmo fluxo, da skill `limpar-sessao` (no gatilho 7, sem limpar no fim).
 
 ### 7.4 Modelo de contexto (todo registro curado tem)
 
@@ -258,7 +258,7 @@ Ao indexar, a frase de contexto (tipo, escopo, título) vai na frente do texto. 
 2. O agente busca na memória e nos registros algo parecido e decide: **igual** (só liga a fala como evidência) · **complementa** (propõe atualizar) · **contradiz** (propõe substituir; o antigo vira superado) · **novo** (escreve o registro inteiro).
 3. Propõe numa linha: "Registro G-041 'Card de KPI tem 3 submétricas' (substitui G-012)? ok".
 4. **ok** → grava o `.md`, commit na branch de docs, indexa como vigente. **não** → descarta. **edita: …** → ajusta e grava.
-5. Sem resposta → fica `proposto` e volta na próxima revisão (gatilho 6). **Silêncio não é aprovação:** item que o dono não comentou nunca vira vigente, nem "aprovado pelo dono" numa ficha.
+5. Sem resposta → fica `proposto` e volta na próxima revisão (gatilho 6 ou 7). **Silêncio não é aprovação:** item que o dono não comentou nunca vira vigente, nem "aprovado pelo dono" numa ficha.
 
 O dono só diz ok, não ou edita; o agente escreve o registro com o contexto que tem em mãos. Em lote (seed, demanda concluída): até 20 por vez, numerados.
 
