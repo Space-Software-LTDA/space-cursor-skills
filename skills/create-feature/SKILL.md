@@ -114,12 +114,13 @@ Segue [`../docs/metodo-agentes.md`](../docs/metodo-agentes.md): Controlador + su
 - Tela primeiro no canvas; código só com "pode codar" ([`../docs/ui-gosto.md`](../docs/ui-gosto.md) §0.1).
 - Banco: centavos `…Cents`, UTC, `external…`, `jsonb` por fornecedor, FK pelo nosso id, migration idempotente ([`../docs/banco.md`](../docs/banco.md) BD-01…BD-13).
 - Nada no git antes da validação do dono; PR para `HML`, nunca direto ([`../docs/git-fluxo.md`](../docs/git-fluxo.md)).
+- PR juntado (pelo dono ou, onde a regra do projeto deixa, pelo agente) → **gatilho 7 da memória**: fluxo da `limpar-sessao` só com a conversa desde o PR anterior, grava sem perguntar, sem limpar ([`../docs/metodo-agentes.md`](../docs/metodo-agentes.md) §7.3).
 
 ## Fora de escopo (apontar)
 
 | Pedido | Para |
 |--------|------|
-| Juntar o PR, promover `HML` → `main`, deploy | O dono / Tech Lead ([`../docs/git-fluxo.md`](../docs/git-fluxo.md)) |
+| Juntar o PR, promover `HML` → `main`, deploy | O dono / Tech Lead ([`../docs/git-fluxo.md`](../docs/git-fluxo.md)). Depois do merge, o agente roda o **gatilho 7 da memória** (`limpar-sessao`, modo gatilho 7; [`../docs/metodo-agentes.md`](../docs/metodo-agentes.md) §7.3) |
 | Criar o DS do produto do zero | `design-system-forge` |
 | Tarefa para outro dev implementar | `po-techlead-scrum` |
 | Mudar esta skill | `/skill-update` |

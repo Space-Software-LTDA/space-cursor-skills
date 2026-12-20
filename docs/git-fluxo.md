@@ -79,6 +79,7 @@ Commit, push e PR só depois que o dono aprovar.
 - Título do PR: `PBI-2304 - O que está sendo ajustado` (sem PBI: `tipo: o que muda`).
 - PR com migration diz no texto que **ela roda sozinha no deploy**.
 - Quem junta o PR é quem aprova; o agente abre e não junta.
+- **Depois do merge, gatilho 7 da memória** ([`metodo-agentes.md`](metodo-agentes.md) §7.3): o agente que juntou o PR, ou que soube do merge na conferência de status do começo da sessão, roda o fluxo da skill `limpar-sessao` no modo gatilho 7 (só a conversa desde o PR anterior, grava sem perguntar, sem limpar) e avisa numa linha o que gravou.
 
 **HML ≈ `main`**, inclusive **banco**. Teste e prova de pronto valem neste ambiente como se fosse produção (sem inventar dado que produção nunca teria como único cenário).
 
@@ -87,6 +88,7 @@ Commit, push e PR só depois que o dono aprovar.
 Com homologação validada e **evidências de pronto** anexadas (o que a task listou em `REGRAS DE DDD`: gravação Front, prova Back/contrato, regressão dos paralelos) **e nenhum item do `NÃO DEVE` verdadeiro**:
 
 - Origem: `HML`. Destino: `main`.
+- **Depois do merge, gatilho 7 da memória** ([`metodo-agentes.md`](metodo-agentes.md) §7.3): o agente que juntou o PR `HML` → `main`, ou que soube do merge na conferência de status do começo da sessão, roda o fluxo da skill `limpar-sessao` no modo gatilho 7 (só a conversa desde o PR anterior, grava sem perguntar, sem limpar) e avisa numa linha o que gravou. Se o PR da tarefa já rodou o gatilho, este só reindexa os docs.
 - Review de código **já foi feito** no PR anterior. Aqui o Tech Lead / Release Manager avalia se a branch e os testes estão ok para produção — não é o momento de reabrir o code review linha a linha, salvo problema novo.
 
 ---
