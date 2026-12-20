@@ -51,6 +51,7 @@ Nunca sobrescrever relatório — sempre `…-rN.md`.
 1. [`../docs/README.md`](../docs/README.md) — seção `design-system-apply`  
 2. `.docs/DESIGN_SYSTEM.md` do produto  
 3. [`../docs/ui-gosto.md`](../docs/ui-gosto.md): parte geral **inteira** + seção do tipo do produto em §11  
+3b. [`../docs/gosto/`](../docs/gosto/README.md): todos os `G-` **vigentes**, inteiros (regra + porquê + faz/não faz). Fase A e Scan citam o id quando a tela fere um `G-`  
 4. [`../docs/design-system.md`](../docs/design-system.md) — apoio; **marca do produto manda**  
 5. [VISUAL_QA_METHOD.md](VISUAL_QA_METHOD.md) · [report-template.md](report-template.md) · [reference-anti-slop.md](reference-anti-slop.md)  
 6. Conexão com o canvas: [`../design-system-forge/canvas-ferramentas.md`](../design-system-forge/canvas-ferramentas.md)
@@ -160,7 +161,7 @@ Mais: tipo de produto (ui-gosto §11), alvo de correção (canvas | construtor),
 
 **Só documento.** URL não obrigatória.
 
-1. Ler DS + `ui-gosto.md` (geral + seção do tipo).  
+1. Ler DS + `ui-gosto.md` (geral + seção do tipo) + `G-` vigentes (`docs/gosto/`).  
 2. Diff tokens / `P-…` / anti-padrões vs gosto. Seções de outros tipos → “não se aplica” com motivo.  
 3. Editar `.docs/DESIGN_SYSTEM.md` (nova versão):
    - Fora do gosto → Apêndice rejeitado (salvo **exceção humana** já confirmada — não reverter)  

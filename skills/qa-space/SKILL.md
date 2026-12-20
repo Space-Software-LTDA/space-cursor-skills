@@ -58,6 +58,7 @@ A constituição **não** está resumida neste `SKILL.md`.
 | [`../docs/tom-professor.md`](../docs/tom-professor.md) | Opcional: “Como deveria ser” no achado — citar § DS / AP-FE; **não** copiar decomposição de task |
 | **DS do produto** (`.docs/DESIGN_SYSTEM.md` / anexo da task) | Se existir `P-…`: auditar contra eles. **Não** editar o DS (isso é Apply/Forge) |
 | [`../docs/ui-gosto.md`](../docs/ui-gosto.md) §11.1.5 | Produto cassino: se a tela tiver prova social / jackpot / ticker — global ≠ contextual |
+| [`../docs/gosto/`](../docs/gosto/README.md) — todos os `G-` com `status: vigente` | **Carga fixa, inteira**: regras de gosto do dono, com o porquê. Achado que fere um `G-` cita o id. Não usar `proposto` nem `superado` como régua |
 
 **Não** redesenhar entry point de backend. **Não** publicar ClickUp. **Não** validar visual só com memória ou com bullets deste SKILL. **Não** rodar mini-A / Fix (canvas ou construtor) — só REPORT.
 

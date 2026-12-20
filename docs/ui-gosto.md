@@ -6,6 +6,7 @@
 > **Escopo:** visual / UX. Código Front (AP-FE, FDD) **fora** — isso é `qa-space`.  
 > **Também vale fora das skills:** todo trabalho de tela em qualquer projeto segue §0.1 (desenho antes do código), §3.5, §6.7–§6.9, §7.4–§7.5 e, em painel admin, §11.2.  
 > **Estrutura:** §1–§10 = **parte geral** (vale para todo produto). §11 = **regras por tipo de produto** (cassino, admin…). §12 = anti-slop (geral).  
+> **Registros do dono:** cada regra de gosto aprovada pelo dono, com o porquê e a fala, mora em [`gosto/`](gosto/README.md) como `G-###` ([metodo-agentes.md](metodo-agentes.md) §7). Este arquivo guarda os princípios e os checklists; revisor lê os dois.  
 > **Marcas:** `[AS-IS]` = decisão travada pelo dono do gosto (reviews, glossário, Figma, decisões 2026-09-21/22). `[INFERIDO]` = consolidado de hubs/QA — alinhar com o humano se houver dúvida.  
 > **Origem:** guia 33 (`uiux-miguel-pack`) + decisões 2026-09-21/22 + AI tells compatíveis ([Taste Skill](https://github.com/Leonxlnx/taste-skill) — método, não estética).
 
