@@ -72,6 +72,28 @@ Tela da vez (a primeira é a Home, no tema principal)
      (08b-prototipo-navegavel/playbook.md → “Atualizar o protótipo”)
 ```
 
+**Gosto do cliente (toda tela):**
+
+1. **Redesenho começa pela tela aprovada.** Se a tela já existe e o cliente aprovou, os campos, colunas, KPIs e ações dela ficam; muda o visual e o que tiver motivo escrito. Comparar lado a lado antes de mostrar: nada útil dela pode sumir.
+2. **Antes de mostrar ao cliente e no prompt do revisor sem contexto**, conferir o mapa GOSTA / NÃO GOSTA do tipo do produto no `ui-gosto.md` (admin: §11.2), linha a linha, com PASS/FAIL. O revisor recebe o mapa junto com a necessidade e o DS.
+3. **Antes de aplicar uma correção do cliente, achar a causa** (por que ele não gostou ou sugeriu) e corrigir a causa em todas as telas e componentes onde ela aparece, não só no ponto apontado.
+4. **Conceitos do domínio não se misturam** para cumprir uma regra visual (ex.: juntar duas telas distintas para ter uma fileira de abas só). O plano diz o que cada tela é e o que não é.
+5. **Toda avaliação do cliente vira linha do mapa**: o que gostou e o que não gostou, **com o porquê** (pela `/skill-update`, de forma genérica). O detalhe do produto fica na pasta da demanda.
+
+**Esteira de toda rodada de telas (planejar → validar → desenhar → revisar → QA de padrão):**
+
+1. **Planejar antes de desenhar.** Um plano escrito diz, para cada decisão e cada padrão, **o porquê** e qual componente do DS é usado (peça nova só com justificativa). Com vários desenhistas em paralelo, o plano é **um só** e define os padrões comuns (folha lateral, bloco do usuário, tabela, dicas, estados) antes de alguém desenhar: padronizar depois só pega o que os registros citam.
+2. **Validar o plano** com um revisor sem contexto: recebe a tarefa crua (problema, solução proposta, DS, mapa de gosto) e aprova ou devolve. Sem aprovação, não se desenha.
+3. **Desenhar** seguindo o plano; desvio do plano é escrito com o porquê.
+4. **Revisor sem contexto** (regras): recebe o DS, o problema e a solução; diz se funciona.
+5. **Revisor visual** (obrigatório): recebe a proposta, o público e o **print** de cada tela e avalia o que se vê (alinhamento, buracos, sobreposição, hierarquia, cor). Ler os nós não substitui olhar a tela.
+6. **QA de padrão:** lê tudo o que os desenhistas fizeram e lista onde a mesma coisa está diferente. Não é a lei: desvio com justificativa válida fica; o Controlador sintetiza.
+7. **Nota de 0 a 10 em toda revisão.** Todo revisor (plano, componentes, regras, visual) entrega pontos positivos, pontos negativos, melhoras sugeridas, **nota de 0 a 10** e o que levaria a nota a 10. Nota abaixo de 8 → corrigir e revisar de novo. O 10 nem sempre vem; a nota mostra se a entrega está boa e onde melhorar.
+8. **Componente novo passa por um revisor da ideia** antes de virar padrão: ele diz se a ideia resolve o problema, aponta os pontos positivos e negativos, sugere melhoras e dá nota de 0 a 10.
+9. **As 4 perguntas em cada decisão** (desenhista e revisor): estou indo para o lado certo? o cliente gostaria disto (conferir no mapa de gosto)? ajuda o usuário? é a informação mais útil para este lugar? A resposta curta vai no plano.
+10. **Todo agente recebe sempre** o DS (fundamentos e componentes, pelos ids do arquivo em que trabalha), as regras e as leis do projeto e o mapa de gosto. Faltar um deles é a causa mais comum de tela fora do padrão.
+11. **Rótulo só do dicionário de métricas.** Se o dicionário tem um rótulo que o cliente reprovou, corrigir o dicionário primeiro (é a causa).
+
 **Proteção do canvas (toda rodada):**
 
 1. Antes de editar: cópia com data em `{pasta do canvas}/copias/` (ex.: `produto-20260930-130142-antes-minha-conta.pen`).  
