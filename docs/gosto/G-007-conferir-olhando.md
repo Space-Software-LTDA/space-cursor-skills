@@ -11,7 +11,7 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
-complementado_em: 2026-12-21 (lote 1 da extração, "Todos ok")
+complementado_em: 2026-12-21 (lote 1 da extração, "Todos ok"); 2026-12-21 (extração, "Pode mandar todos!")
 tags: [gosto, ui]
 ---
 
@@ -28,10 +28,8 @@ Telas "aprovadas" por leitura chegaram erradas.
 Toda entrega visual e toda revisão.
 
 ## Como aplicar
-- Faz: print inteiro e de cada parte, com zoom.
-- Não faz: aprovar pela árvore de nós.
-- Faz: levar na entrega os pares canvas × print, em todos os estados e nas três larguras do admin.
-- Não faz: validar só em 1440; dar a suíte verde como prova sem comparar com o canvas.
+- Faz: print inteiro e de cada parte, com zoom; levar na entrega os pares canvas × print, em todos os estados e nas três larguras do admin.
+- Não faz: aprovar pela árvore de nós; validar só em 1440; dar a suíte verde como prova sem comparar com o canvas.
 
 ## Evidência
 - "lembra de validar com IMAGENS" (2026-11-28)
@@ -39,3 +37,5 @@ Toda entrega visual e toda revisão.
 - "VERGONHOSA!" (log 2026-11-26)
 - Por quê do acréscimo: suíte verde sem comparar entregou telas fora do canvas; validar só em 1440 deixou tabela vazar do card.
 - Extraído de ui-gosto.md (linhas 65-72, 561-564)
+- "Ver para crer. Eu exijo que os revisores avaliem visualmente" (agente miguel, linhas 23, 31)
+- "Revisão visual só pelo HTML ou pelo código não vale" (ui-gosto.md, linha 65)

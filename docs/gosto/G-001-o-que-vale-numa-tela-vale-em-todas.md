@@ -11,6 +11,7 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
+complementado_em: 2026-12-21 (extração, "Pode mandar todos!")
 tags: [gosto, ui]
 ---
 
@@ -31,3 +32,5 @@ Toda correção visual ou de comportamento.
 
 ## Evidência
 - "Ajusta isso em todos os provedores" (2026-11-12)
+- "Pedido numa tela vale para o mesmo componente em todas as telas" (ui-gosto.md, linha 63)
+- "O que ele pede numa tela vale para todas, e corrigir só o exemplo é falha" (agente miguel, linha 16)

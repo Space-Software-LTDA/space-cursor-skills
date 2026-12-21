@@ -11,6 +11,7 @@ substituido_por:
 gatilho: 1 (correção do dono)
 aprovado_por: regra da escrita na hora (metodo-agentes §7.9)
 aprovado_em: 2026-12-21
+complementado_em: 2026-12-21 (extração, "Pode mandar todos!")
 tags: [gosto, ui, padrao, consistencia]
 ---
 
@@ -31,3 +32,4 @@ Cards, blocos de informação, colunas e resumos que aparecem em mais de uma tel
 
 ## Evidência
 - "Note a falta de Padrao entre os dois cards! 1 de saque e outro de Deposito [...] 'Depositos Hoje' 1 - VALOR [...] 'Saques em 24H' 1 de 3" (2026-12-21, redesenho do backoffice, Depósitos)
+- GO-HINT-TYPES: "Mesmo dado, mesma dica" (ui-gosto.md, linha 671)

@@ -11,6 +11,7 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
+complementado_em: 2026-12-21 (extração, "Pode mandar todos!")
 tags: [gosto, ui]
 ---
 
@@ -18,6 +19,8 @@ tags: [gosto, ui]
 
 ## Regra
 Um Primário por grupo; a segunda ação importante em Contorno (no máximo um por grupo); o resto neutro; saída em Fantasma.
+A variante do botão vem do significado: ação positiva em Sucesso suave; apagar/recusar em Contorno destrutivo; secundária em Contorno neutro; nunca todos os botões da tela na mesma variante.
+O Primário fica na ação principal do estado atual e muda com ele (deslogado = cadastro; folha pendente = Aprovar).
 
 ## Por quê
 Mostra o caminho ao operador.
@@ -26,8 +29,16 @@ Mostra o caminho ao operador.
 Grupos de ações, rodapés, cabeçalhos.
 
 ## Como aplicar
-- Faz: aplicar a matriz de estados do DS.
-- Não faz: deixar o Contorno sem uso quando há segunda ação importante.
+- Faz: aplicar a matriz de estados do DS; escolher a variante pelo significado da ação; pôr o Primário na ação real do estado atual e trocá-lo quando o estado muda.
+- Não faz: deixar o Contorno sem uso quando há segunda ação importante; pôr todos os botões da tela na mesma variante; Contorno neutro na ação principal; deixar o Primário numa ação que não é a principal do estado.
 
 ## Evidência
 - "Não usamos o botão secundário EM NADA" (2026-12-19)
+- Sem fala do dono achada; regra vinda de ui-gosto.md (linhas 266-278)
+- Por quê do acréscimo: Contorno neutro em ação principal fica "morto".
+- Extraído também de ui-gosto.md (linhas 266-278)
+- "Ainda tem coisas com o status AGUARDANDO com os botões de ação errados!" (sem data achada)
+- Por quê do acréscimo: Decide em um clique.
+- Extraído também de ui-gosto.md (linhas 108-112, 668)
+- Matriz de botões: "Sempre lembre disso" (agente miguel, linha 62)
+- "1 Primary por seção; outline = secondary" (ui-gosto.md, linhas 234, 571)
