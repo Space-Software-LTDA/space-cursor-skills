@@ -21,6 +21,8 @@ disable-model-invocation: true
 
 É o fluxo dos gatilhos 6 (limpar a sessão) e 7 (PR juntado, em qualquer base) da memória dos agentes ([`../../docs/metodo-agentes.md`](../../docs/metodo-agentes.md) §7). No gatilho 7 roda igual, com o resumo do contexto do trabalho do PR antes da fila, e **não limpa** no fim (passo 7). Nada do que vale da conversa se perde quando ela é limpa, e nada entra na memória sem o ok do dono. Não muda código, não junta PR de código, não apaga arquivo.
 
+**É a rede de segurança.** Correção, decisão e explicação útil do dono já sobem na hora, durante a conversa (§7.9). Aqui entra só o que escapou; o que já foi gravado conta como "igual" e não se repete.
+
 Leia o §7 inteiro antes de começar: teste de utilidade (§7.2), modelo de contexto (§7.4), fluxo (§7.5) e o que é proibido (§7.7).
 
 ## Fluxo do agente
@@ -30,7 +32,7 @@ Leia o §7 inteiro antes de começar: teste de utilidade (§7.2), modelo de cont
    - abre com um resumo do contexto em até 5 linhas (o que o PR resolve, por quê, decisões do caminho, o que ficou pendente);
    - **não mostra a fila para aprovação:** grava direto (passo 5) e avisa numa linha o que gravou (metodo-agentes §7.5, exceção do gatilho 7).
 1. **Revisar a conversa inteira**, inclusive o resumo de compactação, se houver. Procurar falas do dono que passam nas 4 perguntas do §7.2: correção, decisão numa escolha, "anota isso", entrega aprovada com o porquê. Pular aprovação curta, pergunta, status, comando, dado pessoal e segredo.
-2. **Comparar com o que já existe** antes de propor: os `G-` (`docs/gosto/` da constituição), os `D-` (`docs/decisoes/` do projeto), as regras do projeto e a busca da memória (`buscar`, camadas L3 e L2). Para cada candidato, decidir: igual (só liga a fala como evidência) · complementa · substitui · novo.
+2. **Comparar com o que já existe** antes de propor, inclusive o que a escrita na hora (§7.9) já gravou nesta conversa: os `G-` (`docs/gosto/` da constituição), os `D-` (`docs/decisoes/` do projeto), as regras do projeto e a busca da memória (`buscar`, camadas L3 e L2). Para cada candidato, decidir: igual (só liga a fala como evidência) · complementa · substitui · novo.
 3. **Juntar os pendentes:** registros com `status: proposto` de sessões anteriores voltam para a fila.
 4. **Mostrar a fila**, numerada, até 20 por vez, uma linha cada:
    ```text
@@ -52,7 +54,7 @@ Leia o §7 inteiro antes de começar: teste de utilidade (§7.2), modelo de cont
 
 - Nunca gravar `vigente` sem o ok do dono para aquele item, fora do gatilho 7.
 - Nunca limpar antes de mostrar a fila, e nunca limpar com a gravação ou o PR falhando sem avisar.
-- A conversa sobe só aqui (ou por ordem do dono): nada de hook ou agendamento.
+- A conversa inteira sobe só aqui (ou por ordem do dono): nada de hook ou agendamento. Os registros sobem na hora (§7.9).
 - Credencial, token e dado pessoal nunca vão para um registro nem para o chat.
 
 ## Método de execução

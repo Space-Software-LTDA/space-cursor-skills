@@ -45,18 +45,21 @@ Você é o **Controlador** ([`../docs/metodo-agentes.md`](../docs/metodo-agentes
 
 Nada aqui pertence a um produto. Nomes de tela, componente e cliente saem do projeto e da conversa. Caso real só em [`exemplos/`](exemplos/README.md).
 
-## Consulta à memória (antes de perguntar ou decidir)
+## Consulta e escrita na memória
 
-Esta é a primeira skill que **lê** a memória dos agentes ([`../docs/metodo-agentes.md`](../docs/metodo-agentes.md) §7), pelo MCP `space-memoria`. Se o MCP não estiver disponível na sessão, seguir sem ele e anotar "memória indisponível" na ficha da tela.
+Segue a consulta (§7.8) e a escrita na hora (§7.9) de [`../docs/metodo-agentes.md`](../docs/metodo-agentes.md). Se o MCP `space-memoria` não estiver disponível na sessão, dizer na primeira resposta e anotar "memória indisponível" na ficha da tela. Nesta skill, os momentos da consulta são:
 
 | Quando | Ferramenta | O que fazer com o resultado |
 |--------|-----------|-----------------------------|
 | Antes de perguntar algo ao dono ou de escolher uma abordagem (fases 0, 4 e 8) | `ja_foi_dito` com a dúvida em uma frase | Achou → usa e cita a fala com a data ("você disse em 12/12: …"); **não pergunta de novo**. Não achou → pergunta |
 | Ao montar o pacote da tela (fase 4) | `buscar` pelo tema da tela, camadas L3 e L2 | Cada `G-`/`D-`/lei que vale entra no pacote **pelo id**, sem copiar o texto |
 | Dúvida sobre de onde veio uma regra | `fonte` do trecho | Lê o contexto antes de aplicar |
+| O dono corrige (qualquer fase) | `ja_foi_dito` com a correção | Já dito → erro repetido: dizer isso e anotar a causa na etapa |
+| Antes de mostrar a tela (fases 7 e 8) | — | Conferir a tela contra os ids do pacote, item por item |
 
 - A busca não substitui a leitura dos `G-` vigentes inteiros pelo revisor (fase 7).
-- **Anotar cada consulta** na etapa da tela: pergunta, o que voltou (ids), se ajudou (sim · não · trouxe regra velha). É o material para decidir se a consulta vai para as outras skills.
+- **Anotar cada consulta** na etapa da tela: pergunta, o que voltou (ids), se ajudou (sim · não · trouxe regra velha). A entrega da tela lista os `G-`/`D-` aplicados.
+- **Escrita na hora:** a fala do dono, em qualquer fase, vira itens na etapa **e é commitada na branch da demanda na mesma resposta** (nunca só em nota da sessão). O que passa no §7.2 sobe na hora por um subagente isolado (§7.9); o gatilho 7 da fase 9 é só a rede.
 - Regra velha na busca (contradição) → usar a vigente, anotar na etapa e propor a correção do registro.
 
 ## Onde gravar
