@@ -34,3 +34,18 @@ O [ui-gosto.md](../ui-gosto.md) guarda os princípios e os checklists; os `G-` g
 | [G-026](G-026-primeira-coluna-e-a-do-olhar.md) | A primeira coluna é a que se bate o olho; em transações, a data | global | vigente |
 | [G-027](G-027-alerta-abaixo-do-sujeito.md) | Numa folha de detalhe, o alerta vem abaixo do jogador | global | vigente |
 | [G-028](G-028-bonus-em-dinheiro-antes-da-porcentagem.md) | Em bônus e rollover, o valor em dinheiro vem antes da porcentagem | global | vigente |
+| [G-029](G-029-desenho-aprovado-antes-do-codigo.md) | Desenho aprovado antes do código; codar só com "pode codar" | global | vigente |
+| [G-030](G-030-nunca-apagar-tela-versao-nova-e-copia.md) | Nunca apagar tela; versão nova é cópia da anterior melhorada | global | vigente |
+| [G-031](G-031-um-exemplo-do-padrao-e-tabela.md) | Um exemplo do padrão + tabela de conteúdos, não instância por instância | global | vigente |
+| [G-032](G-032-toda-acao-tem-destino-desenhado.md) | Toda ação tem o destino desenhado | global | vigente |
+| [G-033](G-033-framework-e-o-motor-nao-o-visual.md) | O framework é o motor, não o visual | global | vigente |
+| [G-034](G-034-referencia-e-molde-de-qualidade.md) | Referência é molde de qualidade, não cor nem layout para copiar | global | vigente |
+| [G-035](G-035-marca-do-produto-manda-na-cor-e-fonte.md) | A marca do produto manda na cor e na fonte | global | vigente |
+| [G-036](G-036-mesma-coisa-mesma-forma.md) | A mesma coisa tem a mesma forma em todo lugar | global | vigente |
+| [G-037](G-037-solucao-mais-simples-sem-burocracia.md) | A solução mais simples que resolve; sem burocracia não pedida | global | vigente |
+| [G-038](G-038-nada-com-cara-de-ia.md) | Nada com cara de IA | global | vigente |
+| [G-039](G-039-alinhado-e-no-ritmo.md) | Alinhado e no ritmo: nada torto, colado, esticado ou sobrando | global | vigente |
+| [G-040](G-040-nada-se-mexe-sozinho.md) | Nada se mexe sozinho: sem scroll indevido, pisca ou salto | global | vigente |
+| [G-041](G-041-nada-se-sobrepoe.md) | Nada se sobrepõe | global | vigente |
+| [G-042](G-042-proporcao-secundario-nao-fica-gordo.md) | Proporção: o secundário não fica gordo | global | vigente |
+| [G-043](G-043-cabecalho-da-pagina-em-uma-linha.md) | Cabeçalho da página em uma linha | global | vigente |
