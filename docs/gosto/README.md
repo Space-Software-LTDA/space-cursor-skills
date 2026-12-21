@@ -104,3 +104,4 @@ O [ui-gosto.md](../ui-gosto.md) guarda os princípios e os checklists; os `G-` g
 | [G-096](G-096-linha-do-tempo-no-detalhe.md) | Linha do tempo no detalhe | global | vigente |
 | [G-097](G-097-metrica-que-denuncia-falha-de-fornecedor.md) | Métrica que denuncia falha de fornecedor | global | vigente |
 | [G-098](G-098-selecao-um-sinal-so.md) | Seleção com um sinal só; fundo e borda juntos só em card de escolha única | global | vigente |
+| [G-099](G-099-kpi-tres-submetricas-reais.md) | Card de KPI tem 3 submétricas reais, o mesmo número em toda a fileira | global | vigente |
