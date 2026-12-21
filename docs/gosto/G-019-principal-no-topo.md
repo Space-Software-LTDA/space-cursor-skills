@@ -11,6 +11,7 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
+complementado_em: 2026-12-21 (extração, "Pode mandar todos!")
 tags: [gosto, ui]
 ---
 
@@ -31,3 +32,4 @@ Páginas e folhas.
 
 ## Evidência
 - "Quem que vai rolar para se suspeitar que tem essa informação lá embaixo?" (2026-12-17)
+- NG-BURIED-INFO: informação-chave enterrada embaixo (ui-gosto.md, linha 706; agente miguel, linha 52)

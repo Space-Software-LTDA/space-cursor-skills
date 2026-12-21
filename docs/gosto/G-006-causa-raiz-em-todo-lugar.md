@@ -11,6 +11,7 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
+complementado_em: 2026-12-21 (extração, "Pode mandar todos!")
 tags: [gosto, ui]
 ---
 
@@ -31,3 +32,4 @@ Todo defeito.
 
 ## Evidência
 - "eu quero que você entenda o problema e verifique se em mais algum outro local também existe" (2026-12-11)
+- "Antes de aplicar qualquer correção do cliente, achar a causa [...] e corrigir a causa em todas as telas" (ui-gosto.md, linha 645)

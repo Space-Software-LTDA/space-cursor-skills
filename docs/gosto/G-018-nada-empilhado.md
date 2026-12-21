@@ -11,7 +11,7 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
-complementado_em: 2026-12-21 (lote 1 da extração, "Todos ok")
+complementado_em: 2026-12-21 (lote 1 da extração, "Todos ok"); 2026-12-21 (extração, "Pode mandar todos!")
 tags: [gosto, ui]
 ---
 
@@ -28,13 +28,12 @@ Ver junto, sem rolar.
 Blocos, cards, selos, folhas.
 
 ## Como aplicar
-- Faz: dois blocos curtos na mesma linha com a mesma altura.
-- Não faz: selo embaixo do nome ou bloco curto em linha própria.
-- Faz: ícone à esquerda e selo à direita na linha do título.
-- Não faz: gastar uma linha inteira com um ícone ou um selo.
+- Faz: dois blocos curtos na mesma linha com a mesma altura; ícone à esquerda e selo à direita na linha do título.
+- Não faz: selo embaixo do nome ou bloco curto em linha própria; gastar uma linha inteira com um ícone ou um selo.
 
 ## Evidência
 - "isso daqui tá muito empilhado! Esses dois poderiam ficar lado a lado" (2026-12-18)
 - "badgezinho aqui ao lado e não abaixo!" (sem data achada)
 - Por quê do acréscimo: uma linha inteira gasta com um ícone.
 - Extraído de ui-gosto.md (linhas 259-264, 747)
+- NG-SHEET-HOLE: lado a lado com a mesma altura (2026-12-17) (ui-gosto.md, linha 701)

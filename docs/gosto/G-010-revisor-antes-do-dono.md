@@ -28,10 +28,8 @@ O dono não quer fazer o papel de QA.
 Toda tela, fluxo ou entrega.
 
 ## Como aplicar
-- Faz: revisar, corrigir e só então mostrar.
-- Não faz: mandar para o dono achar o erro.
-- Faz: pedir sempre a nota de 0 a 10 e como melhorar; ser crítico com tudo.
-- Não faz: revisar só medindo (botão no tamanho certo) sem julgar se está bom.
+- Faz: revisar, corrigir e só então mostrar; pedir sempre a nota de 0 a 10 e como melhorar; ser crítico com tudo.
+- Não faz: mandar para o dono achar o erro; revisar só medindo (botão no tamanho certo) sem julgar se está bom.
 
 ## Evidência
 - "Todo problema que eu vi, você tem que passar por um revisor antes de me passar" (2026-12-11)

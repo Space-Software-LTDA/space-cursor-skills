@@ -11,6 +11,7 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
+complementado_em: 2026-12-21 (extração, "Pode mandar todos!")
 tags: [gosto, ui]
 ---
 
@@ -31,3 +32,4 @@ Quando o agente acha que o pedido está errado.
 
 ## Evidência
 - "eu não sou o DONO DA VERDADE! ME QUESTIONE" (2026-11-24)
+- "mas não faz SEM questionar" (junto de "eu não sou o DONO DA VERDADE! ME QUESTIONE") (agente miguel, linhas 26, 81)

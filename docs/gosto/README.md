@@ -49,3 +49,57 @@ O [ui-gosto.md](../ui-gosto.md) guarda os princípios e os checklists; os `G-` g
 | [G-041](G-041-nada-se-sobrepoe.md) | Nada se sobrepõe | global | vigente |
 | [G-042](G-042-proporcao-secundario-nao-fica-gordo.md) | Proporção: o secundário não fica gordo | global | vigente |
 | [G-043](G-043-cabecalho-da-pagina-em-uma-linha.md) | Cabeçalho da página em uma linha | global | vigente |
+| [G-044](G-044-secao-e-card-com-cabecalho-e-conteudo.md) | Seção = card com cabeçalho e conteúdo juntos | global | vigente |
+| [G-045](G-045-avisos-discretos-sem-bloco-grande.md) | Avisos discretos, sem bloco grande no topo | global | vigente |
+| [G-046](G-046-sanfona-so-quando-o-volume-pede.md) | Sanfona só quando o volume pede | global | vigente |
+| [G-047](G-047-abas-num-nivel-so.md) | Abas num nível só | global | vigente |
+| [G-048](G-048-aba-de-filtro-rapido-nao-troca-as-colunas.md) | Aba de filtro rápido não troca as colunas | global | vigente |
+| [G-049](G-049-abas-e-chips-finos.md) | Abas e chips finos | global | vigente |
+| [G-050](G-050-lista-derivada-vira-aba-da-entidade.md) | Lista derivada vira aba da entidade | global | vigente |
+| [G-051](G-051-historico-num-lugar-so.md) | Histórico num lugar só; log não vira tela | global | vigente |
+| [G-052](G-052-clicar-na-linha-abre-a-folha-lateral.md) | Clicar na linha abre a folha lateral | global | vigente |
+| [G-053](G-053-acao-sempre-a-mao-salvar-no-topo-ou-fixo.md) | Ação sempre à mão: Salvar no topo ou fixo embaixo | global | vigente |
+| [G-054](G-054-criar-fica-no-titulo-da-secao.md) | Criar fica no título da seção | global | vigente |
+| [G-055](G-055-criar-no-lugar-ao-lado-do-seletor.md) | Criar no lugar, ao lado do seletor | global | vigente |
+| [G-056](G-056-filtro-avancado-em-painel-lateral.md) | Filtro avançado em painel lateral | global | vigente |
+| [G-057](G-057-o-que-decide-fica-visivel-na-entidade.md) | O que decide fica visível na tela da entidade | global | vigente |
+| [G-058](G-058-navegacao-mesmo-modelo-no-desktop-e-no-celular.md) | Navegação com o mesmo modelo no desktop e no celular | global | vigente |
+| [G-059](G-059-no-celular-modal-vira-gaveta.md) | No celular, modal vira gaveta | global | vigente |
+| [G-060](G-060-alinhamento-pelo-tipo-da-coluna.md) | Alinhamento pelo tipo da coluna | global | vigente |
+| [G-061](G-061-lista-de-dinheiro-tem-total.md) | Lista de dinheiro tem total | global | vigente |
+| [G-062](G-062-dez-linhas-por-pagina-no-maximo-cinquenta.md) | 10 linhas por página, no máximo 50 | global | vigente |
+| [G-063](G-063-todo-filtro-tem-todas.md) | Todo filtro tem "Todas" | global | vigente |
+| [G-064](G-064-a-lista-volta-como-estava.md) | A lista volta como estava | global | vigente |
+| [G-065](G-065-a-busca-abre-sempre-vazia.md) | A busca abre sempre vazia | global | vigente |
+| [G-066](G-066-nada-vaza-do-card.md) | Nada vaza do card | global | vigente |
+| [G-067](G-067-so-coluna-que-ajuda-a-decidir.md) | Só coluna que ajuda a decidir | global | vigente |
+| [G-068](G-068-item-com-imagem-aparece-com-a-imagem.md) | Item com imagem aparece com a imagem | global | vigente |
+| [G-069](G-069-nome-ou-imagem-de-outra-entidade-abre-a-entidade.md) | Nome ou imagem de outra entidade abre a entidade | global | vigente |
+| [G-070](G-070-varios-itens-na-celula-um-selo-e-mais-n.md) | Vários itens numa célula: um selo e "+N" | global | vigente |
+| [G-071](G-071-o-tipo-do-lancamento-fica-visivel.md) | O tipo do lançamento fica visível | global | vigente |
+| [G-072](G-072-operacao-e-volume-acao-em-massa.md) | Operação é volume: ação em massa e ações rápidas | global | vigente |
+| [G-073](G-073-exportar-escolhendo-as-colunas.md) | Exportar escolhendo as colunas | global | vigente |
+| [G-074](G-074-reordenar-so-em-modo-de-ordem.md) | Reordenar só em modo de ordem, com Cancelar que desfaz | global | vigente |
+| [G-075](G-075-switch-nao-e-status.md) | Switch não é status | global | vigente |
+| [G-076](G-076-hierarquia-por-degrau-e-borda-nao-por-sombra.md) | Hierarquia por degrau e borda, não por sombra | global | vigente |
+| [G-077](G-077-degrau-visivel-num-monitor-comum.md) | Degrau visível num monitor comum, nada chapado | global | vigente |
+| [G-078](G-078-bloco-interno-surface-2-com-borda.md) | Bloco dentro de card, folha ou modal = surface-2 + borda | global | vigente |
+| [G-079](G-079-cor-da-variacao-pelo-que-e-bom-para-o-negocio.md) | Cor da variação pelo que é bom ou ruim para o negócio | global | vigente |
+| [G-080](G-080-texto-so-na-escala-do-ds.md) | Texto só na escala do DS | global | vigente |
+| [G-081](G-081-nome-do-item-pesa-mais-que-a-meta.md) | O nome do item pesa mais que a meta | global | vigente |
+| [G-082](G-082-par-de-botoes-alinhado-e-agrupado.md) | Par de botões alinhado e agrupado | global | vigente |
+| [G-083](G-083-rodape-de-botoes-em-ordem-fixa.md) | Rodapé de botões em ordem fixa | global | vigente |
+| [G-084](G-084-botao-diz-o-que-faz.md) | Botão diz o que faz | global | vigente |
+| [G-085](G-085-acao-com-parametro-tem-o-campo.md) | Ação com parâmetro tem o campo | global | vigente |
+| [G-086](G-086-rotulo-do-dicionario-nada-coloquial.md) | Rótulo do dicionário, nada coloquial | global | vigente |
+| [G-087](G-087-o-mais-curto-possivel-o-obvio-nao-se-escreve.md) | O mais curto possível; o óbvio não se escreve | global | vigente |
+| [G-088](G-088-qualificador-so-com-par.md) | Qualificador só com par | global | vigente |
+| [G-089](G-089-mostrar-o-conceito-que-o-usuario-conhece.md) | Mostrar o conceito que o usuário conhece | global | vigente |
+| [G-090](G-090-datas-pelo-evento.md) | Datas pelo evento, nunca a data de atualização | global | vigente |
+| [G-091](G-091-skeleton-na-hora-do-clique.md) | Skeleton na hora do clique, no formato do conteúdo | global | vigente |
+| [G-092](G-092-todo-estado-desenhado-um-conjunto-so.md) | Todo estado desenhado, um conjunto só | global | vigente |
+| [G-093](G-093-movimento-curto-e-sem-teatro.md) | Movimento curto e sem teatro | global | vigente |
+| [G-094](G-094-dica-onde-pede-explicacao-com-tracejado.md) | Dica onde pede explicação, com tracejado no valor | global | vigente |
+| [G-095](G-095-cartao-flutuante-no-nome-da-pessoa.md) | Cartão flutuante no nome da pessoa, no sistema todo | global | vigente |
+| [G-096](G-096-linha-do-tempo-no-detalhe.md) | Linha do tempo no detalhe | global | vigente |
+| [G-097](G-097-metrica-que-denuncia-falha-de-fornecedor.md) | Métrica que denuncia falha de fornecedor | global | vigente |

@@ -28,10 +28,8 @@ Duplicar cria duas verdades e retrabalho.
 Componente, token, tela, função, documento.
 
 ## Como aplicar
-- Faz: consultar o DS, o catálogo e o código antes.
-- Não faz: criar variante paralela.
-- Faz: trocar a peça solta pela oficial e entregar a lista das trocas ao dono.
-- Não faz: criar variante sem pedido; criar componente novo antes do layout aprovado.
+- Faz: consultar o DS, o catálogo e o código antes; trocar a peça solta pela oficial e entregar a lista das trocas ao dono.
+- Não faz: criar variante paralela; criar variante sem pedido; criar componente novo antes do layout aprovado.
 
 ## Evidência
 - "ANTES DE FAZER PROCURA SE NÃO TEM ALGO COMPATÍVEL! isso sempre! pra não gerar retrabalho" (2026-12-19)
