@@ -28,8 +28,10 @@ Toda tela, de qualquer produto.
 ## Como aplicar
 - Faz: usar superfície, borda e tipografia do DS (G-015, G-008).
 - Não faz: usar qualquer item da lista de proibidos.
+- Vale também para o degradê de "fade" no pé de lista com rolagem: a rolagem se mostra pela barra (G-100). O dono só abriria exceção se ficasse muito bom.
 
 ## Evidência
 - "Acho a faixa muito cara de IA, por isso não gosto" (log 2026-12-19)
 - "isso daqui claramente foi feito no vibe coding" (log 2026-10-13)
+- "Degrade inclusive é uma coisa que eu ODEIO / A nao ser que fique MUITO BOM, mas se nao acho muita cara de IA" (2026-12-21, sobre o degradê sugerido por um revisor no pé de uma lista com rolagem)
 - Extraído de ui-gosto.md (linhas 78, 113-136, 171-175, 737-752) / agente miguel (linha 55)
