@@ -32,3 +32,4 @@ Toda nova rodada de tela ou fluxo.
 
 ## Evidência
 - "oque eu aprovei PERMANECE! e precisa ser inspiração para as próximas telas" (2026-12-18)
+- KYC: "eu já tinha uma versão dela aprovada [...] Não quero perder." · Rollover: "eu já tinha aprovado um layout de rollover que tinha ficado bom." · Experts: "eu já tinha polido legal [...] e tu foi lá e mexeu" (2026-12-20, revisão das páginas 01–10 do redesenho do backoffice, itens K1, D3, E1; ligado pela escrita na hora em 2026-12-21)

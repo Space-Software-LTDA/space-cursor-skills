@@ -26,3 +26,11 @@ O [ui-gosto.md](../ui-gosto.md) guarda os princípios e os checklists; os `G-` g
 | [G-018](G-018-nada-empilhado.md) | Nada empilhado: lado a lado, na mesma altura | global | vigente |
 | [G-019](G-019-principal-no-topo.md) | O principal no topo, acima da dobra | global | vigente |
 | [G-020](G-020-sem-espaco-vazio.md) | Espaço vazio sem função é proibido | global | vigente |
+| [G-021](G-021-saldo-antes-depois-com-seta.md) | Mudança de saldo mostra antes → depois com seta colorida | global | vigente |
+| [G-022](G-022-telas-irmas-mesmo-rotulo.md) | Telas irmãs mostram a mesma informação com o mesmo rótulo e formato | global | vigente |
+| [G-023](G-023-valor-sem-card-no-bloco.md) | Dentro de um bloco de linhas, o valor vai sem card em volta | global | vigente |
+| [G-024](G-024-informacao-no-bloco-do-assunto.md) | A informação mora no bloco do assunto dela | global | vigente |
+| [G-025](G-025-fundo-coerente-entre-telas.md) | A cor de fundo não muda de uma tela para outra | global | vigente |
+| [G-026](G-026-primeira-coluna-e-a-do-olhar.md) | A primeira coluna é a que se bate o olho; em transações, a data | global | vigente |
+| [G-027](G-027-alerta-abaixo-do-sujeito.md) | Numa folha de detalhe, o alerta vem abaixo do jogador | global | vigente |
+| [G-028](G-028-bonus-em-dinheiro-antes-da-porcentagem.md) | Em bônus e rollover, o valor em dinheiro vem antes da porcentagem | global | vigente |
