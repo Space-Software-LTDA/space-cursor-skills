@@ -11,6 +11,7 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
+complementado_em: 2026-12-21 (lote 1 da extração, "Todos ok")
 tags: [gosto, ui]
 ---
 
@@ -18,6 +19,7 @@ tags: [gosto, ui]
 
 ## Regra
 O que é curto fica lado a lado, na mesma altura, em vez de empilhado.
+Ícone à esquerda e selo à direita, na mesma linha do título; nunca numa linha só deles. Exceção só nomeada no DS (ilustração de estado vazio).
 
 ## Por quê
 Ver junto, sem rolar.
@@ -28,6 +30,11 @@ Blocos, cards, selos, folhas.
 ## Como aplicar
 - Faz: dois blocos curtos na mesma linha com a mesma altura.
 - Não faz: selo embaixo do nome ou bloco curto em linha própria.
+- Faz: ícone à esquerda e selo à direita na linha do título.
+- Não faz: gastar uma linha inteira com um ícone ou um selo.
 
 ## Evidência
 - "isso daqui tá muito empilhado! Esses dois poderiam ficar lado a lado" (2026-12-18)
+- "badgezinho aqui ao lado e não abaixo!" (sem data achada)
+- Por quê do acréscimo: uma linha inteira gasta com um ícone.
+- Extraído de ui-gosto.md (linhas 259-264, 747)
