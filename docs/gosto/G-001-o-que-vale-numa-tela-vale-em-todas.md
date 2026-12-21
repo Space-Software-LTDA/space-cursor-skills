@@ -34,3 +34,4 @@ Toda correção visual ou de comportamento.
 - "Ajusta isso em todos os provedores" (2026-11-12)
 - "Pedido numa tela vale para o mesmo componente em todas as telas" (ui-gosto.md, linha 63)
 - "O que ele pede numa tela vale para todas, e corrigir só o exemplo é falha" (agente miguel, linha 16)
+- Erro repetido: "no depósito nós não temos esse tooltip [...] de histórico igual tem no saque. Lembre-se, quando fizer um canto, tem que fazer no outro" e "você arrumou [a rolagem] no histórico do depósito, não arrumou no saque [...] Na linha do tempo do saque tá igual. Tem que ajustar lá também" (2026-12-21, redesenho do backoffice, Depósitos × Saques)
