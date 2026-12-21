@@ -15,7 +15,7 @@ A constituição também vale para o dia a dia de qualquer projeto Space, não s
 ```text
 1. Este README
 2. metodo-demandas.md   ← toda solicitação vira demanda (pedido literal, snapshot, dor/causa, etapas, reaproveitamento)
-3. metodo-agentes.md    ← controlador + subagentes, roteador de correção, leis comuns, memória dos agentes (§7)
+3. metodo-agentes.md    ← controlador + subagentes, roteador de correção, leis comuns, memória dos agentes (§7: consultar no §7.8, escrever na hora no §7.9, em toda tarefa)
 4. Conforme o trabalho:
    - banco, migration, dinheiro, datas, ids externos, idempotência → banco.md (+ nomenclatura.md, padrao-ouro.md)
    - git, PR, deploy → git-fluxo.md
@@ -43,7 +43,7 @@ PO, QA e contexto de produto **não** são o mesmo leitor. O mesmo arquivo serve
 | `project-context-doc` | Documentar o produto que **já existe** no código | A constituição vira **guardrail G-xxx** quando o código de fluxo/contrato importa. Não gera PBI. |
 | `product-from-idea` | Definir um produto novo da ideia à tarefa (12 fases) | A constituição entra só nas fases do time (Setup, DS, Telas, Tarefas), pelas skills que ela chama. Nas fases de produto (1–5) não se lê constituição. |
 | `create-feature` | Levar uma feature nova num produto que **já existe** do pedido ao PR para `HML` (12 fases com gates) | A constituição é a **regra de cada fase**: a skill guarda só a ordem, os gates e o "Pronto quando" e aponta arquivo + seção/ID. Quem executa a fase lê o trecho apontado, não um resumo. |
-| `redesign` | Redesenhar telas de um produto que **já existe** (nível P · M · G), tela por tela, até o OK do dono e a entrega a tarefas ou código | A constituição é a regra de cada fase e o gosto vem dos `G-`/`D-` **por id**; primeira skill que consulta a memória (§7) antes de perguntar ou decidir. Back-end novo vai para a `create-feature`. |
+| `redesign` | Redesenhar telas de um produto que **já existe** (nível P · M · G), tela por tela, até o OK do dono e a entrega a tarefas ou código | A constituição é a regra de cada fase e o gosto vem dos `G-`/`D-` **por id**; consulta a memória (§7.8) antes de perguntar, decidir e entregar, e a fala do dono sobe na hora (§7.9). Back-end novo vai para a `create-feature`. |
 | `skill-update` | Manter o pack | Garante que o mapa deste README continue verdadeiro. Não usa a constituição para task nem para QA. |
 
 **Proibido:** a skill de QA “completar” uma task de back com entry point. A skill de PO “aprovar visual” no lugar do QA. A skill de contexto inventar stack nova em vez de descrever o que o repo faz. Forge inventariar mock como lei. Apply inventar `P-…` ausente (voltar ao Forge).
@@ -244,7 +244,7 @@ Task com **API nova/alterada:** o contrato vai ao **Apidog** no pipeline da skil
 
 | Arquivo | Por quê | Como usar |
 | --- | --- | --- |
-| [metodo-agentes.md](metodo-agentes.md) §1, §3, §7 | Controlador e cartão, revisor sem contexto, memória dos agentes (consulta, gatilhos 6 e 7, silêncio) | Arquitetura da skill; fases 4, 7, 8 e 9 |
+| [metodo-agentes.md](metodo-agentes.md) §1, §3, §7 | Controlador e cartão, revisor sem contexto, memória dos agentes (consulta §7.8, escrita na hora §7.9, gatilhos 6 e 7 como rede, silêncio) | Arquitetura da skill; fases 4, 7, 8 e 9 |
 | [metodo-demandas.md](metodo-demandas.md) + [_moldes/](_moldes/) | O redesenho é uma demanda; cada tela é uma etapa | Fases 1 e 9 |
 | [gosto/](gosto/README.md) | O gosto do dono, um registro por regra | Fase 2 (proposto pendente), 4 (por id) e 7 (o revisor lê todos os vigentes) |
 | As regras do projeto | Canvas, frame do DS, catálogo de componentes, exceções | Antes da fase 0 |

@@ -173,7 +173,7 @@
 
 **Passos:**
 1. Mostrar a tela (prints) com o que mudou e os achados abertos.
-2. A fala do dono vira **itens** na etapa: gostou · não gostou · por quê, com as palavras dele.
+2. A fala do dono vira **itens** na etapa: gostou · não gostou · por quê, com as palavras dele. Commit na branch da demanda na mesma resposta. O que passa no §7.2 sobe na hora (§7.9 de [`../docs/metodo-agentes.md`](../docs/metodo-agentes.md)).
 3. Porquê não claro → `ja_foi_dito`; não achou → perguntar antes de mexer.
 4. O que o dono **não comentou** nesta tela → entra em **Congelado**. Decisão proposta pelo agente precisa do sim explícito ([`../docs/metodo-agentes.md`](../docs/metodo-agentes.md) §7.5).
 5. Correção → o mesmo desenhista; volta à fase 6.
@@ -195,7 +195,7 @@
 1. Decisões na tabela da ficha, com quem decidiu. A que vale além da demanda é candidata a `D-`; gosto novo do dono é candidato a `G-`.
 2. Etapa da tela fechada (5 a 8 do molde), ficha e índice em dia, com o resumo das consultas à memória.
 3. Commit e PR de docs. Anotar na ficha: "gatilho 7 aguarda o merge".
-4. Quando o PR for juntado: **gatilho 7** (§7.3), que grava os candidatos conforme o §7.5. Decisão que o agente propôs e o dono não respondeu nunca aparece como "aprovada" na ficha.
+4. Quando o PR for juntado: **gatilho 7** (§7.3), rede de segurança do que não subiu na hora, conforme o §7.5. Decisão que o agente propôs e o dono não respondeu nunca aparece como "aprovada" na ficha.
 
 **Pronto quando:** etapa fechada; PR de docs aberto; pendência do gatilho 7 anotada. A próxima tela pode abrir antes do merge.
 

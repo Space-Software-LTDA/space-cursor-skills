@@ -8,7 +8,7 @@ status: proposto     # proposto · vigente · superado
 vigente_desde:
 substitui:
 substituido_por:
-gatilho: 1           # 1 correção · 2 decisão · 3 ordem · 4 entrega aprovada · 5 demanda concluída · 6 limpar a sessão
+gatilho: 1           # 1 correção · 2 decisão · 3 ordem · 4 entrega aprovada · 5 demanda concluída · 6 limpar a sessão · 7 PR juntado · 8 explicação útil
 aprovado_por:        # sempre o dono
 aprovado_em:
 tags: []

@@ -232,8 +232,9 @@ Uma fala do dono só vira registro se passar nas quatro perguntas:
 | 5 | Demanda concluída | A ficha muda para concluída | Candidatos `D-` da tabela de decisões |
 | 6 | **Limpar a sessão** | O dono manda limpar ("limpa a sessão", `/limpar-sessao`) | Antes de limpar: revisa a conversa, mostra a fila de candidatos, grava só o aprovado, sobe a conversa como bruto e só então limpa |
 | 7 | **PR juntado, em qualquer base** (`HML` ou `main`) | O agente junta o PR na sessão, ou fica sabendo que ele foi juntado (conferência de status no começo da sessão) | Lê só a conversa **desde o PR anterior até este**; monta o resumo do contexto e a fila; **grava e sobe sem perguntar** (exceção do §7.5) e avisa numa linha o que gravou. Sobe a conversa como bruto e reindexa os docs e a descrição do PR. Assim nada depende só de o dono mandar limpar |
+| 8 | Explicação útil | O dono explica um problema e uma solução que serve para outros casos, mesmo sem ser correção | `G-` ou `D-` (lição) |
 
-Nada sobe a cada mensagem: a coleta acontece só nos gatilhos 6 e 7, ou por ordem do dono. Os dois rodam o mesmo fluxo, da skill `limpar-sessao` (no gatilho 7, sem limpar no fim).
+**Os gatilhos 1 a 4 e 8 sobem na hora**, pela escrita na hora (§7.9), sem esperar PR nem limpeza. **Os gatilhos 6 e 7 são a rede de segurança:** rodam o fluxo da skill `limpar-sessao` (no gatilho 7, sem limpar no fim) e pegam o que escapou; o que já subiu na hora conta como "igual" e não se repete. Dono, 2026-12-21: "Em qualquer momento você manda uma mensagem corrigindo, tem que subir [...] também tem que subir na hora, não esperar PR".
 
 ### 7.4 Modelo de contexto (todo registro curado tem)
 
@@ -258,6 +259,7 @@ Ao indexar, a frase de contexto (tipo, escopo, título) vai na frente do texto. 
 2. O agente busca na memória e nos registros algo parecido e decide: **igual** (só liga a fala como evidência) · **complementa** (propõe atualizar) · **contradiz** (propõe substituir; o antigo vira superado) · **novo** (escreve o registro inteiro).
 3. Propõe numa linha: "Registro G-041 'Card de KPI tem 3 submétricas' (substitui G-012)? ok".
 4. **ok** → grava o `.md`, commit na branch de docs, indexa como vigente. **não** → descarta. **edita: …** → ajusta e grava.
+   - **Exceção, escrita na hora (§7.9):** o agente não pergunta. Grava como vigente o que passou no teste do §7.2 e na comparação do passo 2, com `aprovado_por: regra da escrita na hora`, e avisa numa linha. Decisão tomada pelo agente, sem o sim do dono, sobe só como `proposto`.
    - **Exceção, gatilho 7 (PR juntado):** o agente não pergunta. Grava como vigente o que passou no teste do §7.2 e na comparação do passo 2, com `aprovado_por: regra do gatilho 7`, e avisa numa linha ("Gravei D-012, D-013"). O dono corrige depois, se quiser ("tira o D-013" vira `superado`). Dono, 2026-12-20: "Do último PR até esse PR, o histórico de conversa, extrair as coisas e fazer a fila para subir [...] nem me pergunta, ele só faz e sobe".
 5. Sem resposta → fica `proposto` e volta na próxima revisão (gatilho 6 ou 7). **Silêncio não é aprovação:** item que o dono não comentou nunca vira vigente, nem "aprovado pelo dono" numa ficha.
 
@@ -277,9 +279,52 @@ A busca devolve por camada, a de mais autoridade primeiro. A camada de cima semp
 Conteúdo sensível (dado pessoal, token, senha) que chegar ao banco junto de uma conversa é guardado como veio e sai **mascarado** em toda resposta; sem máscara, só para quem o dono marcou como ADM.
 
 ### 7.7 Proibido
-- Gravar `vigente` sem o ok do dono, fora do gatilho 7.
+- Gravar `vigente` sem o ok do dono, fora da escrita na hora (§7.9) e do gatilho 7. Decisão do agente sem o sim do dono nunca é vigente.
+- Deixar fala do dono que passa no §7.2 só na conversa, em nota solta ou esperando PR ou limpeza.
+- Perguntar ao dono, decidir gosto ou regra, ou entregar sem a consulta do §7.8.
 - Registro só no banco.
 - Resumir com IA e jogar fora a fala original.
 - Um registro com várias regras.
-- Subir conversa a cada mensagem, por hook ou agendamento, sem o dono ter definido.
+- Subir a conversa inteira a cada mensagem, por hook ou agendamento, sem o dono ter definido. O que sobe na hora (§7.9) é o registro e a fala de origem dele, não a conversa.
+
+### 7.8 Consulta: quando e como ler a memória
+
+**Por quê:** memória que ninguém lê não evita erro repetido. Dono, 2026-12-21: "não sei se ele andou consultando, parece que não, porque ele repetiu muito erro. Então a regra de consulta deixar muito clara quando e como consulta".
+
+Ferramentas do MCP `space-memoria`: `buscar` (regras e estado por assunto), `ja_foi_dito` (se o dono já falou isso), `fonte` (de onde veio um trecho), `buscar_historico` (o que aconteceu).
+
+**Quando, sempre:**
+
+| # | Momento | Ferramenta | O que fazer com o resultado |
+|---|---|---|---|
+| 1 | Começo de cada tarefa, tela ou etapa | `buscar` pelo assunto, camadas L3 e L2 | Ler os `G-`, `D-` e leis que voltarem **antes** de começar; os que valem entram na lista da tarefa pelo id |
+| 2 | Antes de perguntar ao dono ou decidir gosto, regra ou abordagem | `ja_foi_dito` com a dúvida em uma frase | Achou → aplica e cita a fala com a data, **sem perguntar de novo**. Não achou → pergunta |
+| 3 | Quando o dono corrige | `ja_foi_dito` com a correção | Já tinha sido dito → é **erro repetido**: dizer isso na resposta, ligar a fala como nova evidência do registro e anotar a causa (§4) |
+| 4 | Antes de entregar | — | Conferir a entrega contra a lista do momento 1, item por item |
+| 5 | Dúvida de onde veio uma regra | `fonte` do trecho | Ler o contexto antes de aplicar |
+
+**Como:**
+- A pergunta é o assunto em uma frase curta, nunca a mensagem inteira do dono.
+- A camada de cima vence (§7.6). L1 e L0 são evidência, não regra. Regra velha que contradiz a vigente → usar a vigente, anotar e propor a correção do registro.
+- **Provar que consultou:** cada consulta fica anotada na etapa ou na ficha (pergunta, ids que voltaram, se aplicou). A entrega lista os `G-` e `D-` aplicados. O revisor confere a entrega contra essa lista.
+- MCP indisponível → dizer na primeira resposta, anotar "memória indisponível" e ler `docs/gosto/` e `docs/decisoes/` pelo arquivo.
+
+### 7.9 Escrita na hora
+
+**Por quê:** o que fica só na conversa se perde quando ela compacta, cai ou dura dias sem PR. Dono, 2026-12-21: "se eu corrigir porque uma cor tá feia, analisa o contexto, vê a validade, trata os dados e sobe. Na hora [...] numa conversa isolada" e "sempre se perguntar em toda mensagem que eu mando, será que é válido mandar?".
+
+**Em toda mensagem do dono**, antes de responder, o agente passa a fala pelo teste do §7.2. Vale para correção (até "essa cor tá feia"), decisão, ordem, entrega aprovada com o porquê e explicação de um problema com uma solução que serve para outros casos (gatilhos 1 a 4 e 8).
+
+**Passou → sobe na hora, sem perguntar**, por um subagente isolado em segundo plano, que não trava a conversa (modelo pela complexidade, §1 regra 6):
+1. Recebe a fala literal com a data, o contexto mínimo (tarefa, tela, o que o agente tinha feito) e onde gravar.
+2. Busca na memória e nos registros e decide: igual (só liga a fala como evidência) · complementa · contradiz (o antigo vira `superado`) · novo.
+3. Trata: tira dado pessoal e segredo; uma regra por registro; escreve com o modelo do §7.4, com o porquê tirado do contexto.
+4. Grava o `G-` (gosto, nesta constituição) ou o `D-` (decisão, no projeto) com `status: vigente`, `aprovado_por: regra da escrita na hora` e o gatilho.
+5. Abre o PR de docs, junta (PR só de docs) e reindexa a memória.
+6. Devolve uma linha, que o agente repete ao dono: "Gravei G-031 'Cor só com propósito' (complementa G-008)".
+
+- A correção também corrige o artefato na hora, e a skill pelo §4.
+- Decisão do agente sem o sim do dono → sobe como `proposto`. Dúvida se passa no teste → `proposto`, e volta na fila do gatilho 6 ou 7.
+- Várias falas na mesma mensagem → um subagente, um PR.
+- O dono corrige depois, se quiser: "tira o G-031" vira `superado`.
 
