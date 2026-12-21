@@ -11,7 +11,7 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
-complementado_em: 2026-12-21 (extração, "Pode mandar todos!"); 2026-12-21 (decisão Contorno, "Aprovo")
+complementado_em: 2026-12-21 (extração, "Pode mandar todos!"); 2026-12-21 (decisão Contorno, "Aprovo"); 2026-12-21 (evidência, cartão do jogador em Saques)
 tags: [gosto, ui]
 ---
 
@@ -33,6 +33,7 @@ Grupos de ações, rodapés, cabeçalhos.
 - Não faz: pôr toda ação de seção em Contorno colorido (vários Contornos competem com o Primário); deixar o Contorno sem uso quando há segunda ação importante; pôr todos os botões da tela na mesma variante; Contorno neutro na ação principal; deixar o Primário numa ação que não é a principal do estado.
 
 ## Evidência
+- "mantem como ta! a regra manda ter 1 botao PRIMARIO e 1 botao secundario! o mais importante fica com o contorno!" (2026-12-21, redesenho do backoffice, cartão flutuante do jogador em Saques: o dono manteve as duas ações em Contorno e confirmou a regra)
 - Contradição com a tabela da §6.7 do ui-gosto.md (toda ação de seção e a ação principal de linha em Contorno) decidida pelo dono em 2026-12-21: "Aprovo" à proposta "no máximo um Contorno colorido por grupo, as outras ações de seção em Contorno neutro e as ações da linha em ícone".
 - "Não usamos o botão secundário EM NADA" (2026-12-19)
 - Sem fala do dono achada; regra vinda de ui-gosto.md (linhas 266-278)

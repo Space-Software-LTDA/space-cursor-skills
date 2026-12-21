@@ -11,6 +11,7 @@ substituido_por:
 gatilho: 1 (correção do dono)
 aprovado_por: regra da escrita na hora (metodo-agentes §7.9)
 aprovado_em: 2026-12-21
+complementado_em: 2026-12-21 (preferência pelo rótulo "Data")
 tags: [gosto, ui, tabela, data]
 ---
 
@@ -31,3 +32,4 @@ Colunas de data e hora em tabelas e listas (transações, eventos, históricos),
 
 ## Evidência
 - "essa data [na extrema] direita que tem na tabela me dá uma certa agonia [...] tá só o horário, não acho legal. Para mim tem que ter a data completa [...] um dia ali" (2026-12-21, redesenho do backoffice, Depósitos)
+- Complemento (não muda a regra): o dono prefere o rótulo "Data" para a coluna de data. "Mantem solicitado MAAS confesso que prefiro Data!" (2026-12-21, redesenho do backoffice, Saques × Depósitos; no bet ficou "Solicitado" em Saques, decisão D-008 do projeto)
