@@ -15,6 +15,7 @@
 
 **Passos:**
 1. Lista das telas, cada uma com o que existe hoje: rota, print da produção (ou do ambiente local), página do canvas se houver.
+   - Conferir no app do canvas **qual arquivo e qual cópia** estão abertos (pasta principal × worktree) e anotar o caminho na ficha. O nome que veio no pedido pode ser de outro arquivo.
 2. `ja_foi_dito` sobre o redesenho dessas telas (nível, back-end, o que o dono já reclamou). Usar o que voltar antes de perguntar.
 3. Propor o nível, com o destino do back-end:
 
@@ -123,6 +124,7 @@
 **Ler:** só o pacote. No canvas, só o frame do DS e a página da tela.
 
 **Passos:** desenhar a tela e os estados do pacote; prints só do que mudou; devolver a lista do que fez × pacote, que o Controlador grava na etapa da tela.
+- Mudança num componente usado por tela já aprovada: a parte nova entra **desligada por padrão** e é ligada só nas instâncias desta tela.
 
 **Pronto quando:** cada item de "mudar" feito; nada de "preservar" mexido; só componentes do checklist.
 
@@ -172,11 +174,12 @@
 **Ler:** etapa da tela (pacote, achados abertos, congelado).
 
 **Passos:**
+0. **Revisão em lote** (o dono fala de várias telas de uma vez): quebrar a fala em itens **por tela**, gravar na etapa, combinar a ordem com o dono e corrigir **uma tela por vez**, cada uma com o seu OK.
 1. Mostrar a tela (prints) com o que mudou e os achados abertos.
 2. A fala do dono vira **itens** na etapa: gostou · não gostou · por quê, com as palavras dele. Commit na branch da demanda na mesma resposta. O que passa no §7.2 sobe na hora (§7.9 de [`../docs/metodo-agentes.md`](../docs/metodo-agentes.md)).
 3. Porquê não claro → `ja_foi_dito`; não achou → perguntar antes de mexer.
 4. O que o dono **não comentou** nesta tela → entra em **Congelado**. Decisão proposta pelo agente precisa do sim explícito ([`../docs/metodo-agentes.md`](../docs/metodo-agentes.md) §7.5).
-5. Correção → o mesmo desenhista; volta à fase 6.
+5. Correção → o mesmo desenhista; volta à fase 6. Antes, **cruzar os itens de outras telas** que tocam o mesmo componente ou padrão (ex.: um pedido sobre um componente, feito na lista de outra tela, vale também para esta) e aplicar junto.
 6. Sem o dono (modo noturno): uma rodada do mesmo revisor da fase 7 (dentro do teto de 2), e a tela fica **"aguarda dono"**, nunca fechada.
 
 **Pronto quando:** OK do dono com a frase; itens e congelado gravados na etapa.
