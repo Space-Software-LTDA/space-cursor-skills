@@ -11,14 +11,14 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
-complementado_em: 2026-12-21 (extração, "Pode mandar todos!")
+complementado_em: 2026-12-21 (extração, "Pode mandar todos!"); 2026-12-21 (decisão Contorno, "Aprovo")
 tags: [gosto, ui]
 ---
 
 # G-016 · Hierarquia de botões: um Primário, Contorno para a segunda
 
 ## Regra
-Um Primário por grupo; a segunda ação importante em Contorno (no máximo um por grupo); o resto neutro; saída em Fantasma.
+Um Primário por grupo; a segunda ação importante em Contorno (no máximo um por grupo); as outras ações de seção (Adicionar…, Ligar…, Enviar…) em Contorno neutro; saída em Fantasma. Ação da linha não é botão em Contorno: vai em ícone com dica (G-017).
 A variante do botão vem do significado: ação positiva em Sucesso suave; apagar/recusar em Contorno destrutivo; secundária em Contorno neutro; nunca todos os botões da tela na mesma variante.
 O Primário fica na ação principal do estado atual e muda com ele (deslogado = cadastro; folha pendente = Aprovar).
 
@@ -30,9 +30,10 @@ Grupos de ações, rodapés, cabeçalhos.
 
 ## Como aplicar
 - Faz: aplicar a matriz de estados do DS; escolher a variante pelo significado da ação; pôr o Primário na ação real do estado atual e trocá-lo quando o estado muda.
-- Não faz: deixar o Contorno sem uso quando há segunda ação importante; pôr todos os botões da tela na mesma variante; Contorno neutro na ação principal; deixar o Primário numa ação que não é a principal do estado.
+- Não faz: pôr toda ação de seção em Contorno colorido (vários Contornos competem com o Primário); deixar o Contorno sem uso quando há segunda ação importante; pôr todos os botões da tela na mesma variante; Contorno neutro na ação principal; deixar o Primário numa ação que não é a principal do estado.
 
 ## Evidência
+- Contradição com a tabela da §6.7 do ui-gosto.md (toda ação de seção e a ação principal de linha em Contorno) decidida pelo dono em 2026-12-21: "Aprovo" à proposta "no máximo um Contorno colorido por grupo, as outras ações de seção em Contorno neutro e as ações da linha em ícone".
 - "Não usamos o botão secundário EM NADA" (2026-12-19)
 - Sem fala do dono achada; regra vinda de ui-gosto.md (linhas 266-278)
 - Por quê do acréscimo: Contorno neutro em ação principal fica "morto".
