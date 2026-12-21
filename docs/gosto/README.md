@@ -26,7 +26,7 @@ O [ui-gosto.md](../ui-gosto.md) guarda os princípios e os checklists; os `G-` g
 | [G-018](G-018-nada-empilhado.md) | Nada empilhado: lado a lado, na mesma altura | global | vigente |
 | [G-019](G-019-principal-no-topo.md) | O principal no topo, acima da dobra | global | vigente |
 | [G-020](G-020-sem-espaco-vazio.md) | Espaço vazio sem função é proibido | global | vigente |
-| [G-021](G-021-saldo-antes-depois-com-seta.md) | Mudança de saldo mostra antes → depois com seta colorida | global | vigente |
+| [G-021](G-021-saldo-antes-depois-com-seta.md) | Mudança de saldo mostra antes → depois com a seta do meio em tendência colorida | global | vigente |
 | [G-022](G-022-telas-irmas-mesmo-rotulo.md) | Telas irmãs mostram a mesma informação com o mesmo rótulo e formato | global | vigente |
 | [G-023](G-023-valor-sem-card-no-bloco.md) | Dentro de um bloco de linhas, o valor vai sem card em volta | global | vigente |
 | [G-024](G-024-informacao-no-bloco-do-assunto.md) | A informação mora no bloco do assunto dela | global | vigente |
