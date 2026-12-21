@@ -576,7 +576,7 @@ Monocromia (SpaceBatch, dangpt, SHER AI): válida para produtos monocromáticos;
 | GO-ICON-ROW-ACTIONS | Ações da linha em ícone com dica → G-017 |
 | GO-SWITCH-PROVIDER | Trocar o fornecedor de um item (ex.: o gateway de um pagamento) por uma ação fácil + modal de escolha. Por quê: o item vem atribuído e às vezes precisa sair por outro |
 | GO-STATE-FIRST-ACTION | O Primário é a ação real do estado → G-016 |
-| GO-TIMELINE-COLLAPSE | Linha do tempo com 3–4 eventos e "Ver tudo" → G-096 |
+| GO-TIMELINE-COLLAPSE | Linha do tempo em card de altura limitada rola por dentro, sem "Ver tudo" → G-100 |
 | GO-CARD-GRID-ITEMS | Itens visuais em cards, como o usuário final vê → G-068 |
 | GO-HINT-TYPES | Um tipo de dica por dado, igual em todas as telas → G-094, G-022 |
 | GO-SIDEBAR-CLEAR | Barra lateral com grupos claros, item ativo óbvio e botão de fixar/recolher → G-058 |

@@ -17,7 +17,7 @@ tags: [gosto, ui, detalhe, auditoria]
 # G-096 · Linha do tempo no detalhe
 
 ## Regra
-O detalhe mostra cada evento, quem fez, quando e por quê; 3–4 eventos e "Ver tudo".
+O detalhe mostra cada evento, quem fez, quando e por quê. Se o card tem altura limitada, a lista rola por dentro (G-100).
 
 ## Por quê
 Explica o estado atual; nada some sem rastro.
@@ -26,9 +26,10 @@ Explica o estado atual; nada some sem rastro.
 Folhas e telas de detalhe de itens com histórico.
 
 ## Como aplicar
-- Faz: mostrar cada evento com quem, quando e por quê; limitar a 3–4 eventos e oferecer "Ver tudo".
+- Faz: mostrar cada evento com quem, quando e por quê; em card de altura limitada, rolar por dentro (G-100).
 - Não faz: mostrar só o estado atual, sem o rastro de como chegou nele.
 
 ## Evidência
 - "não podemos perder informações! só nos logs não é confiável!" (log 2026-11-17)
 - Extraído de ui-gosto.md (linhas 654, 669) / agente miguel (linha 70)
+- "se o card é limitado, é só colocar um scroll no proprio card!" (2026-12-21): tirou desta regra o limite de 3–4 eventos com "Ver tudo"; ver G-100
