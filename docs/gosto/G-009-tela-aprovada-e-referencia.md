@@ -31,3 +31,4 @@ Redesenho de tela que já existe.
 
 ## Evidência
 - "As informações lá estão perfeitas, não é para mudar" (2026-12-16)
+- "Eu quero a que eu já tenho hoje [...] por questão de funcionalidade" · "eu prefiro a minha tela atual" · "eu já tenho um modal de depósito aprovado. Em vez de você usar [...] não ficou legal" (2026-12-20, revisão das páginas 01–10 do redesenho do backoffice, itens U17, E3, U6; ligado pela escrita na hora em 2026-12-21)
