@@ -34,3 +34,4 @@ Painéis (admin): cards com lista curta dentro de folha ou página.
 ## Evidência
 - "Aqui, nao vejo tanta 'utilidade' desse ver todos! se o card é limitado, é só colocar um scroll no proprio card!" (2026-12-21; folha de um depósito do backoffice, cards "Histórico de depósito" e "Linha do tempo")
 - "Mas precisa ter a Barra de rolagem!" (2026-12-21; complemento da mesma fala)
+- A rolagem foi feita no depósito e não na linha do tempo do saque: "Tem que ajustar lá também" (2026-12-21; vale nas telas irmãs, G-001)

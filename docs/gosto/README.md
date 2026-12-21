@@ -106,3 +106,4 @@ O [ui-gosto.md](../ui-gosto.md) guarda os princípios e os checklists; os `G-` g
 | [G-098](G-098-selecao-um-sinal-so.md) | Seleção com um sinal só; fundo e borda juntos só em card de escolha única | global | vigente |
 | [G-099](G-099-kpi-tres-submetricas-reais.md) | Card de KPI tem 3 submétricas reais, o mesmo número em toda a fileira | global | vigente |
 | [G-100](G-100-card-de-altura-limitada-rola-por-dentro.md) | Card de altura limitada rola por dentro, sem "Ver tudo" | global | vigente |
+| [G-101](G-101-data-da-tabela-sempre-completa.md) | Coluna de data mostra a data completa, nunca só a hora | global | vigente |
