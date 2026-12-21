@@ -69,7 +69,8 @@ Segue a consulta (§7.8) e a escrita na hora (§7.9) de [`../docs/metodo-agentes
 | O redesenho (pedido, nível, decisões, etapas por tela) | `docs/demandas/AAAA-MM-DD-slug/` do projeto ([`../docs/metodo-demandas.md`](../docs/metodo-demandas.md) §3) |
 | Decisão que vale além da demanda | `D-` em `docs/decisoes/` do projeto ([`../docs/metodo-agentes.md`](../docs/metodo-agentes.md) §7) |
 | Gosto novo do dono | `G-` proposto em `docs/gosto/` da Constituição, pelo fluxo do §7 |
-| Desenho | O arquivo de canvas do projeto (caminho nas regras do projeto) |
+| Desenho | O arquivo de canvas do projeto (caminho nas regras do projeto). Conferir no app qual cópia está aberta (pasta principal × worktree) e trabalhar nela |
+| Etapa, quando a branch da demanda está aberta em outra worktree | Branch própria a partir de `origin/<branch da demanda>` e push em fast-forward para ela (sem force); nunca só em nota da sessão |
 | Âncora desta skill | `.docs/redesign/ANCORA.md` (fora do git; [`../docs/metodo-agentes.md`](../docs/metodo-agentes.md) §5) |
 
 Sem pasta de falas: as falas do dono estão na memória (camada L0).
