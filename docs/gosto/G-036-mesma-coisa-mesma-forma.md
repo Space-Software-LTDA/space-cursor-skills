@@ -11,7 +11,7 @@ substituido_por:
 gatilho: 3 (ordem explícita, lote de extração do ui-gosto e do agente miguel)
 aprovado_por: dono, 2026-12-21, "Todos ok" (lote 1 da extração)
 aprovado_em: 2026-12-21
-complementado_em: 2026-12-22 (evidência, lista de acessos vira tabela); 2026-12-22 (tabela de acessos aprovada)
+complementado_em: 2026-12-22 (evidência, lista de acessos vira tabela); 2026-12-22 (tabela de acessos aprovada); 2026-12-22 (nem toda lista vira tabela)
 tags: [gosto, ui, padrao, componente]
 ---
 
@@ -33,7 +33,8 @@ Toda peça que aparece em mais de uma tela.
 ## Evidência
 - "ficou ruim viu! podia ser uma tabelinha mais bonita, tabela mesmo! essa "lista" ficou uma merda!" (dono, 2026-12-22, redesenho do backoffice no projeto bet, lateral Acessos da ficha do usuário). **Repetido:** em 2026-12-18 ele já tinha cobrado a tabela padrão que não foi usada (fala abaixo).
 - **Exemplo aprovado:** a lateral Acessos refeita em tabela. "gostei muito da tabela de aceso!" (dono, 2026-12-22, redesenho do backoffice no projeto bet)
-- **Proposta do agente, ainda sem o sim do dono (não é regra vigente; ele perguntou "quais outras seriam?"):** toda lista de registros repetidos, também nas laterais, usa a tabela padrão.
+- **Nem toda lista vira tabela:** "Concordo com ele" (dono, 2026-12-22, redesenho do backoffice no projeto bet), sobre a escolha do revisor em oito cartões: três viram tabela e cinco ficam como lista (no projeto bet, D-023). A proposta de passar todas para tabela caiu.
+- **Interpretação, critério do revisor sem medida fixada pelo dono:** cartão largo vira tabela; cartão de meia coluna da lateral fica como lista.
 - "O que deixa as pessoas sem entender são padrões" (log 2026-12-17)
 - "não dá pra dizer que quem fez essas telas de usuário aqui foi a mesma pessoa que fez as telas de saque" (log 2026-12-18)
 - "a gente tem tabela padrão, não foi usada" (log 2026-12-18)
