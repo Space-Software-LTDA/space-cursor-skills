@@ -109,3 +109,4 @@ O [ui-gosto.md](../ui-gosto.md) guarda os princípios e os checklists; os `G-` g
 | [G-101](G-101-data-da-tabela-sempre-completa.md) | Coluna de data mostra a data completa, nunca só a hora | global | vigente |
 | [G-102](G-102-tela-que-junta-reaproveita-a-origem.md) | Tela que junta dados de outras reaproveita a página de origem | global | vigente |
 | [G-103](G-103-par-de-saldo-com-icone-da-carteira.md) | O par de saldo antes → depois mostra a carteira por um ícone, com dica | global | vigente |
+| [G-104](G-104-texto-da-tabela-nao-encosta-na-borda.md) | Em toda tabela, o texto nunca encosta na borda | global | vigente |
