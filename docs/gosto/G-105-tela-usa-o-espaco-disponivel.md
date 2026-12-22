@@ -11,7 +11,7 @@ substituido_por:
 gatilho: 1 (fala do dono, escrita na hora, metodo-agentes §7.9)
 aprovado_por: dono (fala na evidência)
 aprovado_em: 2026-12-21
-complementado_em: 2026-12-22 (caixa com sobra no fim, escrita na hora)
+complementado_em: 2026-12-22 (caixa com sobra no fim, escrita na hora); 2026-12-22 (evidência, tabela de Apostas da ficha)
 tags: [gosto, ui, tabela, espacamento, largura, revisao]
 ---
 
@@ -42,6 +42,7 @@ Em toda tabela de qualquer tela (lista principal, tabelas dentro de folhas, card
 - Não faz: julgar a repartição pela árvore de nós; só o print mostra (G-007).
 
 ## Evidência
+- **Reclamação repetida:** "tanto espaço vago entre as primeiras colunas, e a ultima ficou espremida! [...] as ultimas duas colunas ficaram APERTAAADAS e as primeiras ficou sobando pra carai" (dono, 2026-12-22, redesenho do backoffice no projeto bet, tabela de Apostas da ficha do usuário)
 - **Reclamação repetida:** "continua desalinhado! espaço grande no final! a distribuição desses cards nao ta certo aqui [...] imagino que em outrios lugares tambem! ou entao reduz a largura do card completo! ao invez de ele ocupar toooda a largura disponivel" (dono, 2026-12-22, redesenho do backoffice no projeto bet, caixa de antes → depois no Histórico da ficha do usuário). Procurar o mesmo defeito nas outras telas (G-001).
 - "lembre-se de usar o espaço disponivel! isso é regra tambem" e "espaço vago é ruim" (dono, 2026-12-21, redesenho do backoffice; no projeto bet, tabela de Saques na ficha do usuário)
 - "o texto parece ta apertado, a coluna ta apertada" (dono, 2026-07-23)

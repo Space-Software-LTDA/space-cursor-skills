@@ -11,6 +11,7 @@ substituido_por:
 gatilho: 3 (ordem explícita, lote de extração do ui-gosto e do agente miguel)
 aprovado_por: dono, 2026-12-21, "Todos ok" (lote 1 da extração)
 aprovado_em: 2026-12-21
+complementado_em: 2026-12-22 (evidência, lista de acessos vira tabela)
 tags: [gosto, ui, padrao, componente]
 ---
 
@@ -30,6 +31,8 @@ Toda peça que aparece em mais de uma tela.
 - Não faz: desenhar a mesma peça de dois jeitos.
 
 ## Evidência
+- "ficou ruim viu! podia ser uma tabelinha mais bonita, tabela mesmo! essa "lista" ficou uma merda!" (dono, 2026-12-22, redesenho do backoffice no projeto bet, lateral Acessos da ficha do usuário). **Repetido:** em 2026-12-18 ele já tinha cobrado a tabela padrão que não foi usada (fala abaixo).
+- **Proposta do agente, ainda sem o sim do dono (não é regra vigente):** toda lista de registros repetidos, também nas laterais, usa a tabela padrão.
 - "O que deixa as pessoas sem entender são padrões" (log 2026-12-17)
 - "não dá pra dizer que quem fez essas telas de usuário aqui foi a mesma pessoa que fez as telas de saque" (log 2026-12-18)
 - "a gente tem tabela padrão, não foi usada" (log 2026-12-18)
