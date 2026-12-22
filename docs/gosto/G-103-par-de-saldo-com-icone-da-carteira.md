@@ -11,7 +11,7 @@ substituido_por:
 gatilho: 1 (fala do dono, escrita na hora, metodo-agentes §7.9)
 aprovado_por: dono (fala na evidência)
 aprovado_em: 2026-12-21
-complementado_em: 2026-12-21 (dica completa dos valores, "Aprovado"); 2026-12-22 (bônus colorido também no selo e par da carteira de bônus, escrita na hora); 2026-12-22 (selo de cupom conta como bônus); 2026-12-22 (linha do bônus só quando houver); 2026-12-22 (selo com fundo suave e bônus parado fora do par); 2026-12-22 (nome das carteiras, linha entre os pares e selo do cupom com o nome)
+complementado_em: 2026-12-21 (dica completa dos valores, "Aprovado"); 2026-12-22 (bônus colorido também no selo e par da carteira de bônus, escrita na hora); 2026-12-22 (selo de cupom conta como bônus); 2026-12-22 (linha do bônus só quando houver); 2026-12-22 (selo com fundo suave e bônus parado fora do par); 2026-12-22 (nome das carteiras, linha entre os pares e selo do cupom com o nome); 2026-12-22 (evidência, linha do bônus na lista de Depósitos)
 tags: [gosto, ui, saldo, carteira, bonus]
 ---
 
@@ -47,6 +47,7 @@ Em toda tela que mostra o saldo do jogador antes e depois de um movimento: apost
 - Não faz: chamar o saldo real de "Saldo"; coluna ou texto "Real"/"Bônus" ao lado do par; ícone sem dica; ícone num par que não é saldo de jogador; cor fora do DS.
 
 ## Evidência
+- "sim" (dono, 2026-12-22, redesenho do backoffice no projeto bet), em resposta a: pôr a linha de bônus nos depósitos que deram bônus, na lista da página Depósitos?
 - "Nada haver esse nome "Saldo" e nem precisa, se tiver o icone ali que ja definimos, é p suficiente! E ja definimos, e tem que ter no DICIONARIO: Saldo real ABREVIADO é Real com icone, SALDO nao tem relação com "Real"" (dono, 2026-12-22, redesenho do backoffice no projeto bet, coluna Rollover da ficha do usuário). **Erro repetido:** o ícone e o nome "Saldo real" já estavam definidos desde 2026-12-21. O nome do bônus segue o mesmo molde por leitura do agente.
 - "Confesso que senti falta de uma linha dividindo ficou estranho os dois juntos um ebaixo do outro" (dono, 2026-12-22, redesenho do backoffice no projeto bet, par de saldo com duas linhas)
 - "[...] querendo colocar o selo de cupom aqui sabe? o badgezinho com icone e o nome do cupom!" (dono, 2026-12-22, redesenho do backoffice no projeto bet, aba Bônus da ficha do usuário)
