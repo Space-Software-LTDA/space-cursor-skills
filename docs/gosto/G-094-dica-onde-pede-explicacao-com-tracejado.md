@@ -11,7 +11,7 @@ substituido_por:
 gatilho: 3 (ordem explícita, extração do ui-gosto e do agente miguel)
 aprovado_por: dono, 2026-12-21, "Pode mandar todos!" (lotes 2 a 5 da extração)
 aprovado_em: 2026-12-21
-complementado_em: 2026-12-22 (valor dentro do par antes → depois, escrita na hora)
+complementado_em: 2026-12-22 (valor dentro do par antes → depois, escrita na hora); 2026-12-22 (evidência, rollover da lateral do depósito)
 tags: [gosto, ui, dica, tabela]
 ---
 
@@ -31,6 +31,7 @@ Todo dado, rótulo ou ícone que pede explicação (G-022).
 - Não faz: pôr o tracejado no cabeçalho da coluna ou dar dicas diferentes ao mesmo dado.
 
 ## Evidência
+- "SIM" (dono, 2026-12-22, redesenho do backoffice no projeto bet), em resposta a: pontilhado no rollover da lateral do depósito?
 - "Esse cara tem tollTip em TODOS OS CANTOS nao? ele tinha que ter o pontilhado em baixo" (dono, 2026-12-22, redesenho do backoffice no projeto bet, ficha do usuário, sobre o par de saldo antes → depois). Interpretação do agente: a marca vai embaixo do valor final do par, e só no par que tem dica.
 - "A regra é: se tem popUp de hover tem pontilhado" (log 2026-12-18)
 - "Cadê o pontilhado?" (log 2026-12-18)
