@@ -11,7 +11,7 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
-complementado_em: 2026-12-21 (extração, "Pode mandar todos!"; exceção do mesmo status com duas cores, escrita na hora)
+complementado_em: 2026-12-21 (extração, "Pode mandar todos!"; exceção do mesmo status com duas cores, escrita na hora); 2026-12-22 (exceção do violeta parecido com o bônus)
 tags: [gosto, ui]
 ---
 
@@ -33,6 +33,7 @@ Status, selos, alertas, gráficos. As duas cores para o mesmo status valem só q
 - Não faz: cor digitada à mão ou dois status com o mesmo tom; variar a cor de um status por enfeite, sem mudar quem age; usar badge só com cor ou vários formatos de badge; pintar gráfico e grade com várias cores.
 
 ## Evidência
+- **Exceção decidida, não perguntar de novo:** o "Aguardando" do depósito continua violeta, mesmo quase no tom da cor de bônus. "Deixa como ta!" (dono, 2026-12-22, redesenho do backoffice no projeto bet), em resposta a "trocar a cor?".
 - "Cada status tem que ter uma cor! e a cor tem que ter PROPÓSITO" (2026-12-19)
 - Sem fala do dono achada; regra vinda de ui-gosto.md (linhas 281, 574, 618) / agente miguel (linha 63)
 - Por quê do acréscimo: Cor sozinha não se lê; vários formatos parecem sistemas diferentes.

@@ -11,6 +11,7 @@ substituido_por:
 gatilho: 1 (fala do dono, escrita na hora, metodo-agentes §7.9)
 aprovado_por: dono (fala na evidência)
 aprovado_em: 2026-12-21
+complementado_em: 2026-12-22 (par de saldo dentro da célula, escrita na hora)
 tags: [gosto, ui, tabela, espacamento, revisao]
 ---
 
@@ -22,6 +23,8 @@ Em toda tabela, o texto nunca encosta na borda:
 - a última coluna tem pelo menos 12 px de respiro à direita.
 
 Vale no cabeçalho, nas linhas e no total. Quando uma coluna some (por exemplo, uma coluna vazia escondida), a nova última coluna herda o respiro.
+
+Vale também dentro da célula: o par de saldo antes → depois não encosta na borda da caixa dele. Se o valor não cabe com respiro, a coluna alarga.
 
 ## Por quê
 Texto colado na borda parece cortado e torto, e é a "agonia visual" que faz o usuário desconfiar da tela (G-039, G-040). O erro nasce quando a coluna muda (some, troca de ordem) e o respiro ficou na coluna antiga, por isso passa despercebido por quem só olha a coluna que mexeu.
@@ -36,6 +39,7 @@ Em toda tabela de qualquer tela: lista principal, tabelas dentro de folhas later
 - Não faz: julgar o respiro pela árvore de nós ou pelo componente; só o print mostra (G-007).
 
 ## Evidência
+- "aqui ta quase encostando tambem! pode sim!" (dono, 2026-12-22, redesenho do backoffice no projeto bet). Respondia se podia alargar a coluna de saldo em Depósitos e Apostas, em que o valor de 4 dígitos ficava a 2 a 6 px da borda da caixa; ele apontou o mesmo em Saques da ficha do usuário e liberou.
 - "Comeu a borda aqui, ele nao reclamou disso?" (dono, 2026-12-21, redesenho do backoffice; no projeto bet, tabelas de transações da página Apostas)
 - "NOVAMENTE o espaçaento/margin por que isso aconteceu? ele nao identificou o problema? já é a segunda vez" (dono, 2026-12-21, redesenho do backoffice; no projeto bet, tabela Contas ligadas da página Risco)
 - O revisor sem contexto não apontou nenhuma das duas.
