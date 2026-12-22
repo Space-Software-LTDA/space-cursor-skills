@@ -111,3 +111,4 @@ O [ui-gosto.md](../ui-gosto.md) guarda os princípios e os checklists; os `G-` g
 | [G-103](G-103-par-de-saldo-com-icone-da-carteira.md) | O par de saldo antes → depois mostra a carteira por um ícone, com dica | global | vigente |
 | [G-104](G-104-texto-da-tabela-nao-encosta-na-borda.md) | Em toda tabela, o texto nunca encosta na borda | global | vigente |
 | [G-105](G-105-tela-usa-o-espaco-disponivel.md) | A tela usa o espaço disponível; a largura toda é repartida entre as colunas | global | vigente |
+| [G-106](G-106-tela-entrega-o-fluxo-inteiro.md) | Cada tela entrega o fluxo inteiro desenhado, com instâncias do componente de origem | global | vigente |
