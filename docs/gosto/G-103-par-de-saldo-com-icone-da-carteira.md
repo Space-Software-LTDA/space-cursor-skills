@@ -11,7 +11,7 @@ substituido_por:
 gatilho: 1 (fala do dono, escrita na hora, metodo-agentes §7.9)
 aprovado_por: dono (fala na evidência)
 aprovado_em: 2026-12-21
-complementado_em: 2026-12-21 (dica completa dos valores, "Aprovado"); 2026-12-22 (bônus colorido também no selo e par da carteira de bônus, escrita na hora); 2026-12-22 (selo de cupom conta como bônus); 2026-12-22 (linha do bônus só quando houver); 2026-12-22 (selo com fundo suave e bônus parado fora do par)
+complementado_em: 2026-12-21 (dica completa dos valores, "Aprovado"); 2026-12-22 (bônus colorido também no selo e par da carteira de bônus, escrita na hora); 2026-12-22 (selo de cupom conta como bônus); 2026-12-22 (linha do bônus só quando houver); 2026-12-22 (selo com fundo suave e bônus parado fora do par); 2026-12-22 (nome das carteiras, linha entre os pares e selo do cupom com o nome)
 tags: [gosto, ui, saldo, carteira, bonus]
 ---
 
@@ -27,7 +27,9 @@ O ícone tem dica (tooltip) com o nome da carteira ("Saldo real", "Saldo bônus"
 
 Fora do par também: todo selo e todo ícone de bônus usa a cor de bônus do DS (no bet, `$ds-bonus`), em todas as telas, inclusive o selo de cupom que deu bônus; o de saldo real fica neutro. Os selos de bônus e de cupom têm fundo suave na cor de bônus (no bet, `$ds-bonus-soft`), iguais em todas as telas.
 
-Quando o movimento mexe no saldo bônus, o par da carteira de bônus aparece junto do par do saldo real, um embaixo do outro, cada um com o seu ícone. Sem bônus, ou com bônus que o movimento não mexeu, a linha do bônus não aparece.
+Quando o movimento mexe no saldo bônus, o par da carteira de bônus aparece junto do par do saldo real, um embaixo do outro, cada um com o seu ícone. Sem bônus, ou com bônus que o movimento não mexeu, a linha do bônus não aparece. Entre os dois pares há uma linha divisória.
+
+Nome das carteiras, em toda tela: "Saldo real", abreviado "Real" sempre com o ícone; "Saldo bônus", abreviado "Bônus" sempre com o ícone. Onde o espaço é curto, basta o ícone. "Saldo" sozinho nunca é o nome do saldo real.
 
 ## Por quê
 Diz de qual carteira é o saldo sem gastar coluna nem texto, e deixa bônus e real diferentes de relance. Complementa G-021 (o par com a seta do meio) e segue G-008 (cor só do DS e com propósito: a cor de bônus só no presente).
@@ -41,9 +43,13 @@ Em toda tela que mostra o saldo do jogador antes e depois de um movimento: apost
 - Faz: deixar a conta (aposta, prêmio, ajuste) na dica dos valores, não na do ícone.
 - Faz: os valores do par abrem a dica completa (`DS / Tooltip / Completo`): título com o ícone da carteira e o nome do jogador; uma linha por passo (saldo antes; cada movimento com hora, com sinal e cor: saída em vermelho, entrada em verde); divisor; "Depois" em negrito; e a outra carteira com "não mudou" quando ela não mexeu.
 - Faz: manter a dica curta do ícone (só o nome da carteira) junto da dica completa dos valores.
-- Não faz: coluna ou texto "Real"/"Bônus" ao lado do par; ícone sem dica; ícone num par que não é saldo de jogador; cor fora do DS.
+- Faz: mostrar o cupom como selo com ícone e o nome do cupom, também na lista de bônus do jogador.
+- Não faz: chamar o saldo real de "Saldo"; coluna ou texto "Real"/"Bônus" ao lado do par; ícone sem dica; ícone num par que não é saldo de jogador; cor fora do DS.
 
 ## Evidência
+- "Nada haver esse nome "Saldo" e nem precisa, se tiver o icone ali que ja definimos, é p suficiente! E ja definimos, e tem que ter no DICIONARIO: Saldo real ABREVIADO é Real com icone, SALDO nao tem relação com "Real"" (dono, 2026-12-22, redesenho do backoffice no projeto bet, coluna Rollover da ficha do usuário). **Erro repetido:** o ícone e o nome "Saldo real" já estavam definidos desde 2026-12-21. O nome do bônus segue o mesmo molde por leitura do agente.
+- "Confesso que senti falta de uma linha dividindo ficou estranho os dois juntos um ebaixo do outro" (dono, 2026-12-22, redesenho do backoffice no projeto bet, par de saldo com duas linhas)
+- "[...] querendo colocar o selo de cupom aqui sabe? o badgezinho com icone e o nome do cupom!" (dono, 2026-12-22, redesenho do backoffice no projeto bet, aba Bônus da ficha do usuário)
 - "sim" (dono, 2026-12-22, redesenho do backoffice no projeto bet), em resposta a: selo do cupom com valor (R$ 100,00) em roxo com presente? Interpretação do agente: o cupom "Recusado" fica neutro, porque não houve bônus.
 - "o bonus nao tinhamos concordado em ser COLORIDO? tanto no icone [...]" (dono, 2026-12-22, redesenho do backoffice no projeto bet, ficha do usuário). **Erro repetido:** a cor já tinha sido pedida em Apostas, "Uma corzinha aqui? nada haver? pra ficar VISUAL a diferença entre bonus e real?", e não foi levada à ficha (G-001).
 - "nao faz sentido termos um desse duplo? exemplo, em um deposito que ele ganhou saldo bonus, é interessante mostrar a movimentaçao do saldo bonus" e, no saque, "se o saldo bonus zerpi, faz sentido mostrar aqui" (dono, 2026-12-22, redesenho do backoffice no projeto bet, ficha do usuário)
