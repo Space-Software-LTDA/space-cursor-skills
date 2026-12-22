@@ -11,6 +11,7 @@ substituido_por:
 gatilho: 1 (correção do dono)
 aprovado_por: regra da escrita na hora (metodo-agentes §7.9)
 aprovado_em: 2026-12-21
+complementado_em: 2026-12-22 (evidência, card de UTM com caixas)
 tags: [gosto, ui, alinhamento, bloco]
 ---
 
@@ -30,4 +31,5 @@ Blocos de informação de folhas e modais (bloco do jogador, pagamento, bônus).
 - Não faz: pôr um componente com fundo e borda no lugar do valor de uma linha.
 
 ## Evidência
+- **Erro repetido:** "Ficou uma merda KKK [...] Testa algo melhor aqui" (dono, 2026-12-22, redesenho do backoffice no projeto bet, card de UTM da lateral do depósito). O agente tinha posto cada valor numa caixa dentro do card. Que a caixa foi a causa é leitura do agente; o dono não disse o motivo.
 - "E ficou desccentralizado! [...] talvez AI nao precisa ter o 'carrd' ao redor, apenas a info" (2026-12-21, redesenho do backoffice, folha de saque)
