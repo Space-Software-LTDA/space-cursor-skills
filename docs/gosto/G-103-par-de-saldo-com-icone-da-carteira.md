@@ -11,7 +11,7 @@ substituido_por:
 gatilho: 1 (fala do dono, escrita na hora, metodo-agentes §7.9)
 aprovado_por: dono (fala na evidência)
 aprovado_em: 2026-12-21
-complementado_em: 2026-12-21 (dica completa dos valores, "Aprovado"); 2026-12-22 (bônus colorido também no selo e par da carteira de bônus, escrita na hora); 2026-12-22 (selo de cupom conta como bônus)
+complementado_em: 2026-12-21 (dica completa dos valores, "Aprovado"); 2026-12-22 (bônus colorido também no selo e par da carteira de bônus, escrita na hora); 2026-12-22 (selo de cupom conta como bônus); 2026-12-22 (linha do bônus só quando houver)
 tags: [gosto, ui, saldo, carteira, bonus]
 ---
 
@@ -27,7 +27,7 @@ O ícone tem dica (tooltip) com o nome da carteira ("Saldo real", "Saldo bônus"
 
 Fora do par também: todo selo e todo ícone de bônus usa a cor de bônus do DS (no bet, `$ds-bonus`), em todas as telas, inclusive o selo de cupom que deu bônus; o de saldo real fica neutro.
 
-Quando o movimento mexe no saldo bônus, o par da carteira de bônus aparece junto do par do saldo real, um embaixo do outro, cada um com o seu ícone.
+Quando o movimento mexe no saldo bônus, o par da carteira de bônus aparece junto do par do saldo real, um embaixo do outro, cada um com o seu ícone. Sem bônus, a linha do bônus não aparece.
 
 ## Por quê
 Diz de qual carteira é o saldo sem gastar coluna nem texto, e deixa bônus e real diferentes de relance. Complementa G-021 (o par com a seta do meio) e segue G-008 (cor só do DS e com propósito: a cor de bônus só no presente).
@@ -47,7 +47,8 @@ Em toda tela que mostra o saldo do jogador antes e depois de um movimento: apost
 - "sim" (dono, 2026-12-22, redesenho do backoffice no projeto bet), em resposta a: selo do cupom com valor (R$ 100,00) em roxo com presente? Interpretação do agente: o cupom "Recusado" fica neutro, porque não houve bônus.
 - "o bonus nao tinhamos concordado em ser COLORIDO? tanto no icone [...]" (dono, 2026-12-22, redesenho do backoffice no projeto bet, ficha do usuário). **Erro repetido:** a cor já tinha sido pedida em Apostas, "Uma corzinha aqui? nada haver? pra ficar VISUAL a diferença entre bonus e real?", e não foi levada à ficha (G-001).
 - "nao faz sentido termos um desse duplo? exemplo, em um deposito que ele ganhou saldo bonus, é interessante mostrar a movimentaçao do saldo bonus" e, no saque, "se o saldo bonus zerpi, faz sentido mostrar aqui" (dono, 2026-12-22, redesenho do backoffice no projeto bet, ficha do usuário)
-- **Interpretação do agente, sem fala do dono:** o saldo real neutro; a segunda linha só quando o bônus se mexeu (sem movimento, fica só o par do saldo real).
+- **Interpretação do agente, sem fala do dono:** o saldo real neutro; e, quando o jogador tem bônus mas o movimento não mexeu nele, mostrar só o par do saldo real.
+- "Aparece a linha bonus só quando tiver! tem pra que exibir em todos nao!" (dono, 2026-12-22, redesenho do backoffice no projeto bet). A pergunta falava da coluna Rollover e do par de saldo; o agente leu a resposta como válida para os dois.
 - "Gostei do icone que voce tinha colocado no CHIP de saldo viu! por mim isso vira padrao no sistema todo!" e "E ele precisa ter um tollTIp!" (dono, 2026-12-21, redesenho do backoffice; no projeto bet, página Apostas)
 - "naaao, faz um negocio mais elaborado quando bota em cima do saldo!" e, ao ver o resultado, "Aprovado" (dono, 2026-12-21, redesenho do backoffice; no projeto bet, página Apostas)
 
