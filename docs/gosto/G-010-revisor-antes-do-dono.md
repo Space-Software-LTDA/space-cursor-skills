@@ -11,7 +11,7 @@ substituido_por:
 gatilho: seed (lote 1, base do revisor do dono)
 aprovado_por: dono ("Todos ok")
 aprovado_em: 2026-12-20
-complementado_em: 2026-12-21 (lote 1 da extração, "Todos ok")
+complementado_em: 2026-12-21 (lote 1 da extração, "Todos ok"); 2026-12-22 (evidência e proposta do agente, comparar as irmãs)
 tags: [gosto, ui]
 ---
 
@@ -32,6 +32,8 @@ Toda tela, fluxo ou entrega.
 - Não faz: mandar para o dono achar o erro; revisar só medindo (botão no tamanho certo) sem julgar se está bom.
 
 ## Evidência
+- "preto? o avaliador nao viu isso nao? por que isso passou batido?" (dono, 2026-12-22, redesenho do backoffice no projeto bet, ficha do usuário). Causa: o revisor recebeu só o que tinha mudado, sem as abas irmãs.
+- **Proposta do agente, ainda sem o sim do dono (não é regra vigente):** o pedido ao revisor inclui as telas e abas irmãs, para ele comparar umas com as outras.
 - "Todo problema que eu vi, você tem que passar por um revisor antes de me passar" (2026-12-11)
 - "não é só 'medir' os botões! é ver se tá bom… o revisor tem que ser CRÍTICO com tudo!" (log 2026-12-18)
 - "Pede sempre uma nota de 0 a 10 e como poderia melhorar!" (log 2026-12-18)

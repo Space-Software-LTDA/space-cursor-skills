@@ -11,7 +11,7 @@ substituido_por:
 gatilho: 1 (fala do dono, escrita na hora, metodo-agentes §7.9)
 aprovado_por: dono (fala na evidência)
 aprovado_em: 2026-12-21
-complementado_em: 2026-12-21 (dica completa dos valores, "Aprovado")
+complementado_em: 2026-12-21 (dica completa dos valores, "Aprovado"); 2026-12-22 (bônus colorido também no selo e par da carteira de bônus, escrita na hora)
 tags: [gosto, ui, saldo, carteira, bonus]
 ---
 
@@ -25,6 +25,10 @@ Todo par de saldo antes → depois do jogador (tabelas, folhas, linha do tempo, 
 
 O ícone tem dica (tooltip) com o nome da carteira ("Saldo real", "Saldo bônus", "Rodada grátis"); a conta do caminho do dinheiro fica na dica dos valores. O ícone é parte do componente do par (`DS / Célula / Antes e depois`), desligado por padrão e ligado onde o par é saldo de jogador.
 
+Fora do par também: todo selo e todo ícone de bônus usa a cor de bônus do DS (no bet, `$ds-bonus`), em todas as telas; o de saldo real fica neutro.
+
+Quando o movimento mexe no saldo bônus, o par da carteira de bônus aparece junto do par do saldo real, um embaixo do outro, cada um com o seu ícone.
+
 ## Por quê
 Diz de qual carteira é o saldo sem gastar coluna nem texto, e deixa bônus e real diferentes de relance. Complementa G-021 (o par com a seta do meio) e segue G-008 (cor só do DS e com propósito: a cor de bônus só no presente).
 
@@ -32,6 +36,7 @@ Diz de qual carteira é o saldo sem gastar coluna nem texto, e deixa bônus e re
 Em toda tela que mostra o saldo do jogador antes e depois de um movimento: apostas, depósitos, saques, ajustes, bônus, ficha do jogador.
 
 ## Como aplicar
+- Faz: no depósito que deu bônus e no saque que zerou o bônus, mostrar também o antes → depois do bônus.
 - Faz: ligar o ícone no componente do par onde ele é saldo de jogador; um ícone por par, com a dica do nome da carteira.
 - Faz: deixar a conta (aposta, prêmio, ajuste) na dica dos valores, não na do ícone.
 - Faz: os valores do par abrem a dica completa (`DS / Tooltip / Completo`): título com o ícone da carteira e o nome do jogador; uma linha por passo (saldo antes; cada movimento com hora, com sinal e cor: saída em vermelho, entrada em verde); divisor; "Depois" em negrito; e a outra carteira com "não mudou" quando ela não mexeu.
@@ -39,6 +44,9 @@ Em toda tela que mostra o saldo do jogador antes e depois de um movimento: apost
 - Não faz: coluna ou texto "Real"/"Bônus" ao lado do par; ícone sem dica; ícone num par que não é saldo de jogador; cor fora do DS.
 
 ## Evidência
+- "o bonus nao tinhamos concordado em ser COLORIDO? tanto no icone [...]" (dono, 2026-12-22, redesenho do backoffice no projeto bet, ficha do usuário). **Erro repetido:** a cor já tinha sido pedida em Apostas, "Uma corzinha aqui? nada haver? pra ficar VISUAL a diferença entre bonus e real?", e não foi levada à ficha (G-001).
+- "nao faz sentido termos um desse duplo? exemplo, em um deposito que ele ganhou saldo bonus, é interessante mostrar a movimentaçao do saldo bonus" e, no saque, "se o saldo bonus zerpi, faz sentido mostrar aqui" (dono, 2026-12-22, redesenho do backoffice no projeto bet, ficha do usuário)
+- **Interpretação do agente, sem fala do dono:** o saldo real neutro; a segunda linha só quando o bônus se mexeu (sem movimento, fica só o par do saldo real).
 - "Gostei do icone que voce tinha colocado no CHIP de saldo viu! por mim isso vira padrao no sistema todo!" e "E ele precisa ter um tollTIp!" (dono, 2026-12-21, redesenho do backoffice; no projeto bet, página Apostas)
 - "naaao, faz um negocio mais elaborado quando bota em cima do saldo!" e, ao ver o resultado, "Aprovado" (dono, 2026-12-21, redesenho do backoffice; no projeto bet, página Apostas)
 

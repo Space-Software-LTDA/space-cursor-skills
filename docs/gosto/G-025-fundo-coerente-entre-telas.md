@@ -11,7 +11,7 @@ substituido_por:
 gatilho: 1 (correção do dono)
 aprovado_por: regra da escrita na hora (metodo-agentes §7.9)
 aprovado_em: 2026-12-21
-complementado_em: 2026-12-21 (extração, "Pode mandar todos!")
+complementado_em: 2026-12-21 (extração, "Pode mandar todos!"); 2026-12-22 (evidência, blocos sem fundo numa aba)
 tags: [gosto, ui, cor, fundo]
 ---
 
@@ -32,6 +32,7 @@ Toda tela, folha, ficha e modal de um produto.
 - Não faz: escurecer uma tela ou folha "do nada"; criar fundo próprio para uma tela; dar à barra lateral, ao fundo e aos cards cores diferentes entre si.
 
 ## Evidência
+- "preto? o avaliador nao viu isso nao? por que isso passou batido?" (dono, 2026-12-22, redesenho do backoffice no projeto bet, ficha do usuário: os blocos da aba Dados estavam sem fundo, e os das outras abas tinham)
 - "O fundo preto não é o que me ofende" (2026-12-18, redesenho do backoffice, rodada 4)
 - Verificação facial preta enquanto o resto é "cinza meio petróleo": "Como é que do nada virou tudo preto?" (2026-12-20, KYC, item K3)
 - Ficha preta "do nada" (2026-12-20, Usuários, item U3); "Esse preto aí não pegou muito não, viu?" (2026-12-20, Financeiro, item F4)
