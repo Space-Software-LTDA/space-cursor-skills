@@ -114,3 +114,4 @@ O [ui-gosto.md](../ui-gosto.md) guarda os princípios e os checklists; os `G-` g
 | [G-106](G-106-tela-entrega-o-fluxo-inteiro.md) | Cada tela entrega o fluxo inteiro desenhado, com instâncias do componente de origem | global | vigente |
 | [G-107](G-107-botao-de-acao-comeca-com-verbo.md) | Botão de ação começa com verbo | global | vigente |
 | [G-108](G-108-titulo-e-substantivo.md) | Título é substantivo, curto, sem verbo conjugado nem pergunta | global | vigente |
+| [G-109](G-109-coluna-acoes-fixa-no-fim.md) | A coluna "Ações" é fixa no fim da tabela | global | vigente |
