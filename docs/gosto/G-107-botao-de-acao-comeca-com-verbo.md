@@ -44,3 +44,4 @@ Não vale para:
 
 ## Relacionados
 - [G-036](G-036-mesma-coisa-mesma-forma.md) · a mesma coisa tem a mesma forma em todo lugar; aqui, a mesma ação tem o mesmo nome
+- [G-108](G-108-titulo-e-substantivo.md) · título é substantivo; botão leva verbo
